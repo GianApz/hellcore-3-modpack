@@ -611,6 +611,11 @@ hash = "4489e31dadfe5b024981c6f5d135aaf2f8b9aabe145e2f4e996a5907d5726007"
 metafile = true
 
 [[files]]
+file = "options.txt"
+hash = "bf9ec540653aae2e2cc4d434dfd33391a8121e32618be64e89f349d18dbd0f98"
+preserve = true
+
+[[files]]
 file = "resourcepacks/hc3.zip"
 hash = "09a6ce7e53cc35192981fceebf1c243c435339df823aacc5e5572d6c48c1062c"
 
