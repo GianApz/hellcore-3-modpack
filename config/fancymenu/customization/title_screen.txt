@@ -18,14 +18,14 @@ customization {
 }
 
 menu_background {
-  background_type = video
+  background_type = image
   instance_identifier = c1b2c3d4-0001-4000-8000-000000000001
   show_background = true
-  source = [source:local]config/fancymenu/assets/hellcore_bg.mp4
-  loop = true
-  volume = 0.0
-  sound_source = master
+  image_path = [source:local]config/fancymenu/assets/hellcore_bg.png
+  repeat_texture = false
+  slide = false
   parallax = false
+  restart_animated_on_menu_load = true
 }
 
 element {

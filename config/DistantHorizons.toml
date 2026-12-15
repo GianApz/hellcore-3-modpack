@@ -117,7 +117,7 @@ _version = 6
 	[common.multiThreading]
 		#
 		# How many threads should be used by Distant Horizons?
-		numberOfThreads = 1
+		numberOfThreads = 4
 		#
 		# A value between 1.0 and 0.0 that represents the percentage 
 		# of time each thread can run before going idle. 
@@ -125,7 +125,7 @@ _version = 6
 		# This can be used to reduce CPU usage if the thread count 
 		# is already set to 1 for the given option, or more finely 
 		# tune CPU performance.
-		threadRunTimeRatio = "0.5"
+		threadRunTimeRatio = "1.0"
 		#
 		# What Java thread priority should DH's primary thread pools run with? 
 		# 
@@ -310,7 +310,7 @@ _version = 6
 		# 
 		# DISABLED 
 		# No distant terrain will be generated.
-		generatorPlan = "SURFACE_THEN_CHUNKS"
+		generatorPlan = "SURFACE_ONLY"
 		#
 		# If true and the player/camera is moving quickly 
 		# Distant Horizons will pause world gen to improve loading speed 
@@ -497,10 +497,10 @@ _version = 6
 		[client.advanced.graphics]
 			#
 			# Enabling Anti-Aliasing smooths edges and reduces flickering when moving.
-			enableAntiAliasing = false
+			enableAntiAliasing = true
 			#
 			# Enable Screen Space Ambient Occlusion
-			enableSsao = false
+			enableSsao = true
 			#
 			# If true some vanilla graphics settings will be automatically changed 
 			# during DH setup to provide a better experience. 
@@ -521,7 +521,7 @@ _version = 6
 				# Holes are most likely to appear when flying through unloaded terrain. 
 				# 
 				# Increasing the vanilla render distance increases the effectiveness of this setting.
-				overdrawPrevention = "-1"
+				overdrawPrevention = "-1.0"
 				#
 				# Identical to the other frustum culling option
 				# only used when a shader mod is present using the DH API
@@ -584,7 +584,7 @@ _version = 6
 				#  overhangs or walls for floating objects. 
 				#  Tweaking the caveCullingHeight, can resolve some 
 				#  of those issues.
-				enableCaveCulling = false
+				enableCaveCulling = true
 				#
 				# At what Y value should cave culling start? 
 				# Lower this value if you get walls for areas with 0 light.
@@ -691,7 +691,7 @@ _version = 6
 				# also render with their block model. 
 				#  
 				# Turned off when LOD block models are turned off.
-				enableNonCollidingBlockModels = false
+				enableNonCollidingBlockModels = true
 				#
 				# A comma separated list of block resource locations 
 				# that DH won't render with their model. 
@@ -832,7 +832,7 @@ _version = 6
 				# 
 				# Lowest Quality: HEIGHT_MAP
 				# Highest Quality: PIXEL_ART
-				verticalQuality = "HIGH"
+				verticalQuality = "MEDIUM"
 				#
 				# The radius of the mod's render distance. (measured in chunks)
 				# 
@@ -854,7 +854,7 @@ _version = 6
 				# 
 				# Higher settings will increase the distance between drops 
 				# but will increase memory and GPU usage.
-				horizontalQuality = "HIGH"
+				horizontalQuality = "MEDIUM"
 				#
 				# How should LOD transparency be handled. 
 				# 
@@ -868,7 +868,7 @@ _version = 6
 				#     '0' equals to Vanilla Biome Blending of '1x1' or 'OFF', 
 				#     '1' equals to Vanilla Biome Blending of '3x3', 
 				#     '2' equals to Vanilla Biome Blending of '5x5'...
-				lodBiomeBlending = 1
+				lodBiomeBlending = 3
 				#
 				# How should vanilla Minecraft fade into Distant Horizons LODs? 
 				# 

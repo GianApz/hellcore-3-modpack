@@ -58,11 +58,11 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "5bb0a3796aa1baecee9eba56e70d10206c3bfb07920b87584e9cb1b1ff69a5c3"
+hash = "caff8b70dd0ae572bcb08a844d77299fa854742a9f9c3b061c673da9423ddfcd"
 
 [[files]]
 file = "config/drippyloadingscreen/early_loading_startup_profile.properties"
-hash = "2a8af9d821da779311b69b1e52d9d05cb2db96cff28a03566fd40aba42d397f9"
+hash = "d9865bf49406724d39afa307e759c99092ab8910a34f0cebde74ec24164a3ec3"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
@@ -113,6 +113,10 @@ file = "config/fancymenu/assets/end_btn_normal.png"
 hash = "237b4a0d4e04ec08d359484cf79ad5b9d00066c99a685eac0455d28207272067"
 
 [[files]]
+file = "config/fancymenu/assets/hellcore_bg.png"
+hash = "30ef84f0d89a99ae0a4dbd13e60b03302a020a9263d82ed9424c0d19f9984e30"
+
+[[files]]
 file = "config/fancymenu/assets/hellcore_bg.pw.toml"
 hash = "768b885113a8420484ddbd0f3a8497dbb82e2367829e94558854fb2b3b89aa1b"
 metafile = true
@@ -144,7 +148,7 @@ hash = "4179ddfee77f1b3b913c81de7778f61e1923e5012e5241d0581b6943c245260f"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen.txt"
-hash = "55ddd0fa942e4bd48aa2f461c77348d180aeb3aef6008a2a0f558be0ac467bf3"
+hash = "95a3c0a5d8a87b39286bdb25166bef21da3ea63c00e2a90d975ad58287f81285"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
@@ -224,7 +228,7 @@ hash = "c40f19ae614b5e7cb84d524a9924986f972aff7005fb305f463c0dc6d9fa44f3"
 
 [[files]]
 file = "config/hc3pau_confi.json"
-hash = "c48761f45b6deec2d8ec9323bdab143d9565a116dcfcca9cf9255fb4b4c55e4e"
+hash = "63d6f8085469403e95fe77a47578c332600975ef331a49be20f954a4bb29983a"
 
 [[files]]
 file = "config/hc3pecados.json"
@@ -236,7 +240,7 @@ hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
 [[files]]
 file = "config/iris.properties"
-hash = "188c5a3a176fdea8c36faea7d858ad5e22f1d986dba193b8b6e07c31b02644be"
+hash = "5a2f9196baa26e78efe919f13108374ab99e26349c41a6581926f1c06bcddd19"
 
 [[files]]
 file = "config/iris-excluded.json"
@@ -486,13 +490,13 @@ hash = "adf0bbf26a6be2e88622137ee5096610f5b45dff96c2ba34bf49a1ba0efac692"
 metafile = true
 
 [[files]]
-file = "mods/hc3_garou-1.21.1-1.0.pw.toml"
-hash = "96afa397e1e4bac80d2d6a4202a753db76b725a30092c624403c8e00cff48ef5"
+file = "mods/hc3_garou-1.21.1-1.0.1.pw.toml"
+hash = "d7299a7cccb90a4b963404f1274a6ff021b47f95f98ad573ea940ff7064998a7"
 metafile = true
 
 [[files]]
 file = "mods/hc3pau-1.0.0.pw.toml"
-hash = "0daf0da974ecbd3359ab416c169a96b65f10b707e16a22c872d4246e861cba26"
+hash = "825489c6bd477493dbb8cbd5dd1e6ddf2c48b0037bfe6166ac1b78f46856f54f"
 metafile = true
 
 [[files]]
@@ -612,7 +616,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "e1bf929e121bb5f417f21cb54e0f5c9660242fb664052fdb3ca5cc611ebe98fd"
+hash = "7cbb1ef70d2096ece3f65516cdb90a3ae283e53c7dd889cd393183949e00f549"
 preserve = true
 
 [[files]]

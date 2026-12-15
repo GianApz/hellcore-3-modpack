@@ -2,6 +2,7 @@
   "_nota": "Edita los textos desde /hc3pau gui o este JSON y usa /hc3pau reload (solo OP).",
   "muerte": {
     "habilitar_en_muerte_jugador": true,
+    "dropear_inventario_al_morir": true,
     "cambiar_a_espectador": true,
     "kickear_al_morir": true,
     "banear_al_morir": true,
@@ -9,9 +10,9 @@
     "sonido_volumen": 1.0,
     "tiempo_espera_ticks": 100,
     "duracion_animacion_ms": 4700,
-    "mensaje_propio": "&c%player% died!",
-    "mensaje_chat": "&4%player% ha muerto",
-    "mensaje_actionbar": "&4%player% ha muerto",
+    "mensaje_propio": "&c%muerte%",
+    "mensaje_chat": "&4%muerte%",
+    "mensaje_actionbar": "&4%muerte%",
     "mensaje_kick": "GG",
     "mensaje_ban": "Moriste"
   },
