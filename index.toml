@@ -58,11 +58,11 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "36b95d102969093aa1d286fd7bed060ea287db065e4513ab77c699a58702179d"
+hash = "5bb0a3796aa1baecee9eba56e70d10206c3bfb07920b87584e9cb1b1ff69a5c3"
 
 [[files]]
 file = "config/drippyloadingscreen/early_loading_startup_profile.properties"
-hash = "9ea47dc568c9e619a40fde16900dfa7eb5d1d41f607391ae2b38552120f2fba4"
+hash = "2a8af9d821da779311b69b1e52d9d05cb2db96cff28a03566fd40aba42d397f9"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
@@ -216,7 +216,7 @@ hash = "cc512c3d6250b35fece71595794d3cd36485a280a16955637e20329ce3c0aeb0"
 
 [[files]]
 file = "config/guidebook_known_unlocked.txt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "bf7e0a5a5a1bbd4e39557d0ec2b1eb3d07b3f48b36504d37f914ec4ab6e392a8"
 
 [[files]]
 file = "config/hc3_garou-server.toml"
@@ -236,7 +236,7 @@ hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
 [[files]]
 file = "config/iris.properties"
-hash = "cf538e6ad5351c7cf72a94a99f72cabcce54b7a2cb7e3deb095e515d3cf37c63"
+hash = "188c5a3a176fdea8c36faea7d858ad5e22f1d986dba193b8b6e07c31b02644be"
 
 [[files]]
 file = "config/iris-excluded.json"
@@ -612,7 +612,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "bf9ec540653aae2e2cc4d434dfd33391a8121e32618be64e89f349d18dbd0f98"
+hash = "e1bf929e121bb5f417f21cb54e0f5c9660242fb664052fdb3ca5cc611ebe98fd"
 preserve = true
 
 [[files]]

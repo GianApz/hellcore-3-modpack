@@ -521,7 +521,7 @@ _version = 6
 				# Holes are most likely to appear when flying through unloaded terrain. 
 				# 
 				# Increasing the vanilla render distance increases the effectiveness of this setting.
-				overdrawPrevention = "0.9"
+				overdrawPrevention = "-1"
 				#
 				# Identical to the other frustum culling option
 				# only used when a shader mod is present using the DH API
@@ -584,7 +584,7 @@ _version = 6
 				#  overhangs or walls for floating objects. 
 				#  Tweaking the caveCullingHeight, can resolve some 
 				#  of those issues.
-				enableCaveCulling = true
+				enableCaveCulling = false
 				#
 				# At what Y value should cave culling start? 
 				# Lower this value if you get walls for areas with 0 light.
@@ -802,7 +802,7 @@ _version = 6
 				# 0 = black 
 				# 1 = normal 
 				# 2 = near white
-				brightnessMultiplier = "1.2"
+				brightnessMultiplier = "1.0"
 				#
 				# How many detail levels zooming in can increase LOD quality by. 
 				# Higher numbers allow stronger zooms to render crisper terrain, 
@@ -817,7 +817,7 @@ _version = 6
 				# ENABLED: Simulates Minecraft's block shading for LODs. 
 				#               Can be used to force LOD shading when using some shaders. 
 				# DISABLED: All LOD sides will be rendered with the same brightness.
-				lodShading = "DISABLED"
+				lodShading = "AUTO"
 				#
 				# How saturated LOD colors are. 
 				# 
@@ -832,7 +832,7 @@ _version = 6
 				# 
 				# Lowest Quality: HEIGHT_MAP
 				# Highest Quality: PIXEL_ART
-				verticalQuality = "MEDIUM"
+				verticalQuality = "HIGH"
 				#
 				# The radius of the mod's render distance. (measured in chunks)
 				# 
@@ -854,7 +854,7 @@ _version = 6
 				# 
 				# Higher settings will increase the distance between drops 
 				# but will increase memory and GPU usage.
-				horizontalQuality = "MEDIUM"
+				horizontalQuality = "HIGH"
 				#
 				# How should LOD transparency be handled. 
 				# 

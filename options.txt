@@ -22,7 +22,7 @@ narrator:0
 particles:2
 reducedDebugInfo:true
 renderClouds:"false"
-renderDistance:6
+renderDistance:10
 simulationDistance:6
 screenEffectScale:1.0
 soundDevice:""
