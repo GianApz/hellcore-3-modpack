@@ -62,7 +62,7 @@ hash = "caff8b70dd0ae572bcb08a844d77299fa854742a9f9c3b061c673da9423ddfcd"
 
 [[files]]
 file = "config/drippyloadingscreen/early_loading_startup_profile.properties"
-hash = "d9865bf49406724d39afa307e759c99092ab8910a34f0cebde74ec24164a3ec3"
+hash = "bc9f8ca1b5c8a85f557f6f4c169110030944d570ec587ecc572a8f96c66a26bc"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
@@ -240,7 +240,7 @@ hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
 [[files]]
 file = "config/iris.properties"
-hash = "5a2f9196baa26e78efe919f13108374ab99e26349c41a6581926f1c06bcddd19"
+hash = "640c17673bd72c47ccc17abdc458745a2d7c71b30c5a7875949ed111a1bb3244"
 
 [[files]]
 file = "config/iris-excluded.json"
@@ -616,7 +616,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "7cbb1ef70d2096ece3f65516cdb90a3ae283e53c7dd889cd393183949e00f549"
+hash = "493f0c62e5ba326812167f9fa3b8b30b21f80ddf5c7ed0db04ef79ced4760d9a"
 preserve = true
 
 [[files]]
