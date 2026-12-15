@@ -1,0 +1,52 @@
+#Enable the Black Flash mechanic.
+enabled = true
+#Chance (0-1) that a full-strength melee hit opens the timing ring.
+# Default: 0.025
+# Range: 0.0 ~ 1.0
+triggerChance = 0.025
+#Chance (0-1) while you are in the Zone (after landing a Black Flash).
+# Default: 0.1
+# Range: 0.0 ~ 1.0
+zoneTriggerChance = 0.1
+#Minimum attack charge (0-1) needed for a hit to count.
+# Default: 0.9
+# Range: 0.0 ~ 1.0
+minAttackStrength = 0.9
+#Milliseconds the ring takes to close on the crosshair.
+# Default: 600
+# Range: 200 ~ 3000
+ringMs = 600
+#Random variation of the ring speed (0.2 = +/-20%) so it can't be memorised.
+# Default: 0.15
+# Range: 0.0 ~ 0.5
+ringJitter = 0.15
+#Half-width in ms of the perfect timing window.
+# Default: 20
+# Range: 10 ~ 500
+perfectWindowMs = 20
+#Perfect window multiplier while in the Zone.
+# Default: 1.0
+# Range: 1.0 ~ 5.0
+zoneWindowMultiplier = 1.0
+#Damage of the Black Flash strike as a multiple of your fully charged hit (2.5 = 2.5x).
+# Default: 2.0
+# Range: 1.0 ~ 20.0
+damageMultiplier = 2.0
+#Knockback strength of a Black Flash.
+# Default: 1.4
+# Range: 0.0 ~ 10.0
+knockback = 1.4
+#Seconds the Zone lasts after each Black Flash.
+# Default: 10
+# Range: 0 ~ 120
+zoneSeconds = 10
+#Ticks after a timing ring before another one can appear.
+# Default: 10
+# Range: 0 ~ 1200
+cooldownTicks = 10
+#Allow Black Flash against other players.
+allowPvp = true
+#Extra milliseconds allowed for network latency when validating the timing.
+# Default: 350
+# Range: 50 ~ 3000
+latencyGraceMs = 350

@@ -1,0 +1,8 @@
+name = "hc3recomp-1.0.0"
+filename = "hc3recomp-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/hc3recomp-1.0.0.jar"
+hash-format = "sha256"
+hash = "e98c1e0bf4f4e4ba8d842b0775dc71688baba5c407f5b6d47efd8de1f7b5b517"

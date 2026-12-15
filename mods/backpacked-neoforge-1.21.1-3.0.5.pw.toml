@@ -1,0 +1,8 @@
+name = "backpacked-neoforge-1.21.1-3.0.5"
+filename = "backpacked-neoforge-1.21.1-3.0.5.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/backpacked-neoforge-1.21.1-3.0.5.jar"
+hash-format = "sha256"
+hash = "526a1a54e93425644e0cabc38604116e97e86c8d849b59ff37c88ba0727de005"

@@ -1,0 +1,619 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/antixray.toml"
+hash = "b8b71134f9dc5b223abb4d7a5189225ce923a775526cb43f66eeaa5bcdd87a6f"
+
+[[files]]
+file = "config/backpacked.augments.toml"
+hash = "02a0fadf11aa58e9f43f54987e312c213bdc36eb78f907c53b0d76761341b341"
+
+[[files]]
+file = "config/backpacked.backpack.toml"
+hash = "b5b2060f875858daed883c103f437374d201b7059a28f046f4cc97b205c56150"
+
+[[files]]
+file = "config/backpacked.client.toml"
+hash = "f5f2119a74e1f04405ab116f3b3dfdcceb2051c433743e8379f3d7f1d8f77f65"
+
+[[files]]
+file = "config/backpacked.pickpocketing.toml"
+hash = "c57978cacb2b994b9a89632dca992949e7636e70698f9a98e1d2737f142ac4ea"
+
+[[files]]
+file = "config/backpacked.wandering_trader.toml"
+hash = "50dacc67d9c57336f4af3322bd4458b0cc8c8135517408a5c7876e74771af26e"
+
+[[files]]
+file = "config/blackflash-client.toml"
+hash = "1172a8f4feda30a31e4f971c691b810fe54fd0b00d2d64abc18e1881675ea7ce"
+
+[[files]]
+file = "config/blackflash-common.toml"
+hash = "e7198c70f175e196d2206c2d9d096c3b64a5ec967e6402a8890b49aa288412a4"
+
+[[files]]
+file = "config/citresewn.json"
+hash = "e87a4a1446958c6086b169e70fd21289b1a900da758f98bbae855ea3ee842bcd"
+
+[[files]]
+file = "config/cpm.json"
+hash = "228369ee5f7f344bf4401c10c524a2fb6b2e3c6f3d02250539eefb83c2139b3e"
+
+[[files]]
+file = "config/cupboard.json"
+hash = "937698438af081495eebab187013f66570218e1443f35db8a2ca0b4cb6d9638b"
+
+[[files]]
+file = "config/curios-client.toml"
+hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
+
+[[files]]
+file = "config/curios-common.toml"
+hash = "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0"
+
+[[files]]
+file = "config/curios-server.toml"
+hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
+
+[[files]]
+file = "config/DistantHorizons.toml"
+hash = "36b95d102969093aa1d286fd7bed060ea287db065e4513ab77c699a58702179d"
+
+[[files]]
+file = "config/drippyloadingscreen/early_loading_startup_profile.properties"
+hash = "9ea47dc568c9e619a40fde16900dfa7eb5d1d41f607391ae2b38552120f2fba4"
+
+[[files]]
+file = "config/drippyloadingscreen/options.txt"
+hash = "a5cd8a7389550af6351e0a674acb891d01823ca9f1fe2fc2a7f7825eaa09fe62"
+
+[[files]]
+file = "config/dynamic_fps.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/embeddium-fingerprint.json"
+hash = "7fcbb6fca8db5a2135e81cc60f100ab0981943eeacd19d2a153fc47f19812de8"
+
+[[files]]
+file = "config/embeddium-mixins.properties"
+hash = "708750dc530ed52462185c7b1421291db8b292a350e164daaad437ba6f4fe4ef"
+
+[[files]]
+file = "config/embeddium-options.json"
+hash = "d2e4959e829c54fe5046d2ac897e1c0d3e1a2e283474f0fee9fb1f4602087a61"
+
+[[files]]
+file = "config/entity_model_features.json"
+hash = "70d1d7bfcc73070396188b079782d7a48fd67f4fa2251353b21a593c70d391cb"
+
+[[files]]
+file = "config/entity_texture_features.json"
+hash = "31fe95449205cf9c0e247ffe0315193bf49a97ae532336eed891c1617e8606f3"
+
+[[files]]
+file = "config/entityculling.json"
+hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
+
+[[files]]
+file = "config/etf_warnings.json"
+hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
+
+[[files]]
+file = "config/fancymenu/assets/end_btn_hover.png"
+hash = "54c056ea6a941c584bc37a268a1be7a1bd29b864e8924e86a73dc08c297a308c"
+
+[[files]]
+file = "config/fancymenu/assets/end_btn_inactive.png"
+hash = "772a66af5b882c68e22555497fb0874ad8d71241fb01a0c34b0301de604155e9"
+
+[[files]]
+file = "config/fancymenu/assets/end_btn_normal.png"
+hash = "237b4a0d4e04ec08d359484cf79ad5b9d00066c99a685eac0455d28207272067"
+
+[[files]]
+file = "config/fancymenu/assets/hellcore_bg.pw.toml"
+hash = "768b885113a8420484ddbd0f3a8497dbb82e2367829e94558854fb2b3b89aa1b"
+metafile = true
+
+[[files]]
+file = "config/fancymenu/assets/hellcore_logo.png"
+hash = "b0421efd71fee59c4acde0a01b07bb1802f964c0da4d01f0e94d45e76bef2704"
+
+[[files]]
+file = "config/fancymenu/assets/intro.pw.toml"
+hash = "a0feba7f8c050d07551d86916db0818578f22a5e8cb4d44339dfa1e14fc55aaf"
+metafile = true
+
+[[files]]
+file = "config/fancymenu/assets/molten_studios.png"
+hash = "47c8b5f085272bc536c090bb3b0a6649425f95c686389994b29a3883845c0756"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "ae1922ff3e34481bfeb856e8b0be55c51168ba9a7bb404f38aca4ee8d6f5bbce"
+
+[[files]]
+file = "config/fancymenu/customization/drippy_loading_overlay.txt"
+hash = "4179ddfee77f1b3b913c81de7778f61e1923e5012e5241d0581b6943c245260f"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen.txt"
+hash = "55ddd0fa942e4bd48aa2f461c77348d180aeb3aef6008a2a0f558be0ac467bf3"
+
+[[files]]
+file = "config/fancymenu/legacy_checklist.txt"
+hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+
+[[files]]
+file = "config/fancymenu/normalized_scroll_screens.json"
+hash = "9bdd808b0e3e8a7fa3f0f3b543da5905e53cf20b5bceff2a8eac542d5fec56e1"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "3c3ae899927f5159828a39db0b5002c9be917f266f432679db1899c1b6cd3a6a"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cherry_blossom.json"
+hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cozy_campfire.json"
+hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark.json"
+hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark_high_contrast.json"
+hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light.json"
+hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light_high_contrast.json"
+hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
+
+[[files]]
+file = "config/fancymenu/ui_themes/pumpkin_soup.json"
+hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
+
+[[files]]
+file = "config/fancymenu/ui_themes/purple_void.json"
+hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
+
+[[files]]
+file = "config/fancymenu/ui_themes/spooky_season.json"
+hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+
+[[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+
+[[files]]
+file = "config/fancymenu/video_element_controller_metas.json"
+hash = "5f25e110c1f3b6068ed062d4396b3020177dfc95332229b2b069c89bed18bf24"
+
+[[files]]
+file = "config/farsight.json"
+hash = "fa08e8ab6f598763ec37bdba75b029d3760c8f112850edbc94a2202bf749b59e"
+
+[[files]]
+file = "config/ferritecore-mixin.toml"
+hash = "949598a74966422d8d35610321eb09d789802804d3f0114be17b2f10f70905e8"
+
+[[files]]
+file = "config/fml.toml"
+hash = "cc512c3d6250b35fece71595794d3cd36485a280a16955637e20329ce3c0aeb0"
+
+[[files]]
+file = "config/guidebook_known_unlocked.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/hc3_garou-server.toml"
+hash = "c40f19ae614b5e7cb84d524a9924986f972aff7005fb305f463c0dc6d9fa44f3"
+
+[[files]]
+file = "config/hc3pau_confi.json"
+hash = "c48761f45b6deec2d8ec9323bdab143d9565a116dcfcca9cf9255fb4b4c55e4e"
+
+[[files]]
+file = "config/hc3pecados.json"
+hash = "9fd3329d267eb2b7835d49e91aaa1e32cf724d0c4183abad7c47ea96b5f29459"
+
+[[files]]
+file = "config/immediatelyfast.json"
+hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
+
+[[files]]
+file = "config/iris.properties"
+hash = "cf538e6ad5351c7cf72a94a99f72cabcce54b7a2cb7e3deb095e515d3cf37c63"
+
+[[files]]
+file = "config/iris-excluded.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+
+[[files]]
+file = "config/justzoom/config.txt"
+hash = "4ced9e0309c6d35a787880b113ebfaf1ae77ea79dcfb919eee73cd66753500b1"
+
+[[files]]
+file = "config/konkrete/locals/de_de.local"
+hash = "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef"
+
+[[files]]
+file = "config/konkrete/locals/en_us.local"
+hash = "fdf1864fd049b3f1b9af1f8db6c5125a627be7d06a451c778da3329843d3c39a"
+
+[[files]]
+file = "config/konkrete/locals/pl_pl.local"
+hash = "d38a7776e362e4de6082078d803c1c9358d9d40526edfe4bdfd29c552aef76d8"
+
+[[files]]
+file = "config/konkrete/locals/pt_br.local"
+hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
+
+[[files]]
+file = "config/lambdynlights.toml"
+hash = "973698188049dc0a83c62f2abf5a937dadb1797720faa40dec2d7440e906a3f0"
+
+[[files]]
+file = "config/lithium.properties"
+hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
+
+[[files]]
+file = "config/mcqoy.toml"
+hash = "a01de105b940587570677ce4e04881bac95c4e0fe520c43dab689516bd3b7838"
+
+[[files]]
+file = "config/modernfix-common.toml"
+hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "d5cdbf28e513bee81e1c13db0000922dd0008778fa97021c2ed54de18b881545"
+
+[[files]]
+file = "config/moreculling.toml"
+hash = "689f73f9fab4e831dff286a126e4c7fb8a0587cd1220e9284235891cefc8f8f3"
+
+[[files]]
+file = "config/neoforge-client.toml"
+hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
+
+[[files]]
+file = "config/neoforge-common.toml"
+hash = "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73"
+
+[[files]]
+file = "config/neoforge-server.toml"
+hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
+
+[[files]]
+file = "config/NoChatReports/NCR-Client.json"
+hash = "edfe78d985fe67dce28104f3d87673e94c89134144451c291ecedcd2e2c3b480"
+
+[[files]]
+file = "config/NoChatReports/NCR-Common.json"
+hash = "0eaad2630bd70ade719f7810e805810ada25379269ea194e43d3eea30c51dec0"
+
+[[files]]
+file = "config/NoChatReports/NCR-Encryption.json"
+hash = "0f61ac30bfc78653a30d715f793e30a6a43d6715106706487efd0aea5d43a84c"
+
+[[files]]
+file = "config/NoChatReports/NCR-ServerPreferences.json"
+hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
+
+[[files]]
+file = "config/NoChatReports/README.md"
+hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
+
+[[files]]
+file = "config/ok_zoomer/config.json5"
+hash = "32b13b2ce8cab76c065b5da73e392a0ab4117987e1e1af95899421af25c15d0d"
+
+[[files]]
+file = "config/ok_zoomer/config.toml"
+hash = "12773635f8ee3dc52dcb5cb0a627d339eddedca81a3c766500c8d84dab6bb2da"
+
+[[files]]
+file = "config/pehkui-client.toml"
+hash = "5e7703fc7e1ee9b5ae13fc356ed33940e3787fb4c206de670635b465d8d6d950"
+
+[[files]]
+file = "config/pehkui-common.toml"
+hash = "aba6cc9f54dac2e52fc0e4e5e93ddf545f80ab5f187fc447f3f8fe03ef577078"
+
+[[files]]
+file = "config/pehkui-server.toml"
+hash = "6c854242059fe818785de47c75056d14b7ce13f07085bebde1e455b0cc963ecc"
+
+[[files]]
+file = "config/rrls.toml"
+hash = "0352f4f96e9005cb8709373b4e1a1ba01a00d61d84ad84c278b04241f95096bb"
+
+[[files]]
+file = "config/ryoamiclights.toml"
+hash = "2f4dd9c957c7bcfbe1acacf255a2955c38d6c85543346616888dc3cfebd9696e"
+
+[[files]]
+file = "config/sodiumdynamiclights-client.toml"
+hash = "0aa63b19e353812b7daa07ff319a55216461d60d4bb34b72d4b49a073d596032"
+
+[[files]]
+file = "config/sodium-extra.properties"
+hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
+
+[[files]]
+file = "config/sodium-extra-options.json"
+hash = "63142d6e0962de47a9afd0987fa050b1dcf97321ef69e9f587a71b4bee809e2a"
+
+[[files]]
+file = "config/sodium-fingerprint.json"
+hash = "3c701ad6e48f3e71395c2858f29fdeeae60e290a3f174f25c93d4a2e68380a69"
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "8939df3a10627cf3b9a3cc0e2824337923e9a26d11e60f5a1f7c0cfbd171a574"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "07432f64d8127827838c68ba62962348220bf9733a8f02c07bd5cd39f9d40f08"
+
+[[files]]
+file = "config/transition.json"
+hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
+
+[[files]]
+file = "config/trender.json"
+hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
+
+[[files]]
+file = "config/waterconfig.toml"
+hash = "e5806ca350b26f9c299c7b75728f3f9c0664c286470daa027e4ce547097b90a5"
+
+[[files]]
+file = "config/watermedia.toml"
+hash = "6750cfbf1fb1e579baf786362c453834d82293a9080ae98668823949be12d041"
+
+[[files]]
+file = "config/yacl.json5"
+hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+
+[[files]]
+file = "mods/backpacked-neoforge-1.21.1-3.0.5.pw.toml"
+hash = "e6d60aeb0a5befef4fecb1540d07b242aa6fa16a181b21b489d771c86a7cdb84"
+metafile = true
+
+[[files]]
+file = "mods/blackflash-1.0.0.pw.toml"
+hash = "9a206ac5df93e32abd9ed5cc1aa34f59ef4984b832aed3e769b7a731ba4dec61"
+metafile = true
+
+[[files]]
+file = "mods/citresewn-neoforge-1.21.1-0.pw.toml"
+hash = "5cf0fba90145a7ea80258022e67a8f5e3935a05797e34f2337176dd1a4dcecf7"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config-15.0.140-neoforge.pw.toml"
+hash = "db24c0d960c1eb1f2e0cd9c2fd366ec6d8917a294f23be5cf2b319575dc95953"
+metafile = true
+
+[[files]]
+file = "mods/curios-neoforge-9.5.1-1.21.1.pw.toml"
+hash = "ff844d2ccf3593efe19f98446633ee9dea1f6978524258bec03d819ffc965619"
+metafile = true
+
+[[files]]
+file = "mods/customplayermodels-1.21-0.6.28a.pw.toml"
+hash = "9ccb1d822dbe6b34bfd3cdd266f307d2af4b00cc430d7934566eef8532684ebd"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons-3.4.1-1.21.1-fabric-neoforge.pw.toml"
+hash = "49f9db0cf27676e66394cd41eb6a21d6b6ab66476efea6c1e8ee00c3d17202d6"
+metafile = true
+
+[[files]]
+file = "mods/drippyloadingscreen_neoforge_3.2.1_mc_1.21.1.pw.toml"
+hash = "b75974b1edd3856a7c9740929a6f2c6f138aed9ce6f8be8c6d4963034f55078b"
+metafile = true
+
+[[files]]
+file = "mods/drippyloadingscreen-earlywindow_neoforge_3.2.1_mc_1.21.1.pw.toml"
+hash = "3dc7607dbbf12f4b44628db44892c0c456fe6b19d3b5bac80668c33795157f55"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps-3.11.4-minecraft-1.21.0-neoforge.pw.toml"
+hash = "3fa503dffb45aefa8dee21b6327eb53833cbc25a7e797ff91232d6e1fafaee37"
+metafile = true
+
+[[files]]
+file = "mods/entity_model_features-3.3.12-1.21-neoforge.pw.toml"
+hash = "bc41617d0258c7c5c2ed541b8d4b0844431754a1fe12a4b231e6f8b192286aa0"
+metafile = true
+
+[[files]]
+file = "mods/entity_texture_features-7.2.7-1.21-neoforge.pw.toml"
+hash = "d8e0dc13f9d3ca752401f1147da9ddee1177ed03e13a459a555c0c4ea06c9343"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-neoforge-1.12.2-mc1.21.1.pw.toml"
+hash = "c0993d211220861339db3122c986f97aa6b274f597b9c481586021e1788ad026"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu_neoforge_3.11.2_mc_1.21.1.pw.toml"
+hash = "90f76040ee759336025134a929e2956a70ca4cc5fb951bfd72407acd56928457"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-7.0.3-neoforge.pw.toml"
+hash = "10ac8d8a7c49893256bfeb6155b380c449b5c757ad04e267ad359562a07129dd"
+metafile = true
+
+[[files]]
+file = "mods/framework-neoforge-1.21.1-0.13.11.pw.toml"
+hash = "b5ed8b6774dd81a69504d812051004f7bfed829d6de698395da32e6c10803164"
+metafile = true
+
+[[files]]
+file = "mods/fusion-1.3.16-neoforge-mc1.21.1.pw.toml"
+hash = "99e7d99592801c72bc79c284ac912a2a3f609ccdbdca63de7adab74d3195d7b8"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-neoforge-1.21.1-4.8.4.pw.toml"
+hash = "1c357fb43adee95d9fa146bac9b81810e2b9a3e62490f361ed76e03fe60bc04b"
+metafile = true
+
+[[files]]
+file = "mods/guidebook-1.0.0.pw.toml"
+hash = "adf0bbf26a6be2e88622137ee5096610f5b45dff96c2ba34bf49a1ba0efac692"
+metafile = true
+
+[[files]]
+file = "mods/hc3_garou-1.21.1-1.0.pw.toml"
+hash = "96afa397e1e4bac80d2d6a4202a753db76b725a30092c624403c8e00cff48ef5"
+metafile = true
+
+[[files]]
+file = "mods/hc3pau-1.0.0.pw.toml"
+hash = "0daf0da974ecbd3359ab416c169a96b65f10b707e16a22c872d4246e861cba26"
+metafile = true
+
+[[files]]
+file = "mods/hc3pecados-1.0.0.pw.toml"
+hash = "7e2e60c7ab75979040c21b454bf738194c14cb406629251222398329fc9447a1"
+metafile = true
+
+[[files]]
+file = "mods/hc3recomp-1.0.0.pw.toml"
+hash = "c39ea1296c94c3a6db9d73638d6bb7362ee62ef4657083ef66c4963988734d38"
+metafile = true
+
+[[files]]
+file = "mods/hellcore-the-third-uriel-musica-1-de-2.pw.toml"
+hash = "7b01092261170ce96f8aa953170e08a97ec03120ab8b8ef901f38d2258e93948"
+metafile = true
+
+[[files]]
+file = "mods/hidecoords-1.0.0.pw.toml"
+hash = "e809ebd640e2e9b7348bf64ae3b13ee231ef55dd5707671c9d2ef7dbd952289f"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast-neoforge-1.6.15-1.21.1.pw.toml"
+hash = "c5b087c3904e879840366abefb0e2d6df75af7d3b5641fc83399a42c493dcf40"
+metafile = true
+
+[[files]]
+file = "mods/iris-neoforge-1.8.14-beta.1-mc1.21.1.pw.toml"
+hash = "8ea9d57941c7a72b937036c354a2abeb35b09f3d854fb3602bff3dd3144cad96"
+metafile = true
+
+[[files]]
+file = "mods/konkrete_neoforge_1.9.9_mc_1.21.pw.toml"
+hash = "6008c24e1fa9065ed04ad84a3b397f1b5c6ff579db7781442bf52411ead92afe"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights-4.8.11-1.21.1.pw.toml"
+hash = "fee94dd5190c9f3827bb51a215100f4461c7fc727431909c730c9c1af560bb4d"
+metafile = true
+
+[[files]]
+file = "mods/lithium-neoforge-0.15.4-mc1.21.1.pw.toml"
+hash = "95da7d2d587e16b445da1d36308a5453ec98100cbad8a06a80e22edb1b902876"
+metafile = true
+
+[[files]]
+file = "mods/melody_neoforge_1.0.10_mc_1.21.pw.toml"
+hash = "37a1a6238484af345f40854024b76bf5ccf03303726cf638e93c69386d0a54fb"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-neoforge-5.27.27-mc1.21.1.pw.toml"
+hash = "34f23c34af90f2c44825b4bfdaa8e0864ef27d8bb1582749ff0de3ff20c1552e"
+metafile = true
+
+[[files]]
+file = "mods/moreculling-neoforge-1.21.1-1.0.11.pw.toml"
+hash = "fa43080f612f6acffbdb7cf9e00975604d75f93b1bd9f8becfd5c4deb0780a06"
+metafile = true
+
+[[files]]
+file = "mods/nochatreports-neoforge-1.21.1-v2.9.1.pw.toml"
+hash = "3d203995e7bd514746e6bb4bbbe568449e34e741d6a38b7f9035d794e7a9f57c"
+metafile = true
+
+[[files]]
+file = "mods/pehkui-3.8.3-1.21-neoforge.pw.toml"
+hash = "cdb47486d38ea9de25e35a2a5fa7f3203975b69bae5d7a7ac244965ee7b31370"
+metafile = true
+
+[[files]]
+file = "mods/plasmovoice-neoforge-1.21.1-2.1.17.pw.toml"
+hash = "ecc44b6be225f5967ccbd32f523f516180d6652dde234a3372042ed92a327993"
+metafile = true
+
+[[files]]
+file = "mods/polytone-1.21-5.3.8-neoforge.pw.toml"
+hash = "2dbb433657c5a76bd305c5d9cece99371e1b69342a7eea801762429ef6cc74b2"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options-neoforge-2.2.6-mc1.21.1.pw.toml"
+hash = "a131facff80de8a0e1eaa5b4d3614c6cbb8c20c02e667f89c6c8ddf557fe755e"
+metafile = true
+
+[[files]]
+file = "mods/rrls-5.0.11-mc1.21.1-forge.pw.toml"
+hash = "1dedfa92d3f41b68270df16721588804f5fa6b929ecc44e70f734a0a52bc5bec"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra-neoforge-0.9.5-mc1.21.1.pw.toml"
+hash = "20c830b0558c66dcab7c4fe18d50a038b4a3b574b5a62395a82cae0d2c223ae6"
+metafile = true
+
+[[files]]
+file = "mods/sodium-neoforge-0.8.13-mc1.21.1.pw.toml"
+hash = "fe95e853f4aaa07a9e6f8b8b3471a82414fd97ac5d2893ce486bebe3277a0983"
+metafile = true
+
+[[files]]
+file = "mods/watermedia_binaries-3.0.4.pw.toml"
+hash = "34ed85af82fa29608189362bc7478e8af21703e119fcb636d2851787572a6305"
+metafile = true
+
+[[files]]
+file = "mods/watermedia-3.0.4.pw.toml"
+hash = "5aa6807ecff7763007e4b000a66b6eccef7547b5ce44ead0e5549862873fb7db"
+metafile = true
+
+[[files]]
+file = "mods/worldedit-mod-7.3.8.pw.toml"
+hash = "4489e31dadfe5b024981c6f5d135aaf2f8b9aabe145e2f4e996a5907d5726007"
+metafile = true
+
+[[files]]
+file = "resourcepacks/hc3.zip"
+hash = "09a6ce7e53cc35192981fceebf1c243c435339df823aacc5e5572d6c48c1062c"
+
+[[files]]
+file = "resourcepacks/Midnighttigger's Default Connected Textures.zip"
+hash = "7d1995b5ca4e4799536fb57c8bbdb1a9c9a30cb860b54cacbf6cc255ea5daec9"

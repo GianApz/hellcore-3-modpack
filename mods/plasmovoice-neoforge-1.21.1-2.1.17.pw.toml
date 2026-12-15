@@ -1,0 +1,13 @@
+name = "plasmovoice-neoforge-1.21.1-2.1.17"
+filename = "plasmovoice-neoforge-1.21.1-2.1.17.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1bZhdhsH/versions/97HOKGM0/plasmovoice-neoforge-1.21.1-2.1.17.jar"
+hash-format = "sha256"
+hash = "3714890e127dc661031116c845e8d585bd3cd56360cd070b6be9073bd1e2e3de"
+
+[update]
+[update.modrinth]
+mod-id = "1bZhdhsH"
+version = "97HOKGM0"

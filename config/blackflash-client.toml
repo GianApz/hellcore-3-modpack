@@ -1,0 +1,18 @@
+#Full-screen red/black impact frame shader.
+impactFrame = true
+#Freeze the image for a split second on impact (hitstop).
+freezeFrame = true
+#Accessibility: replace the flashing red/black frames with a soft red tint.
+reduceFlashing = false
+#Screen shake intensity (0 = off).
+# Default: 1.0
+# Range: 0.0 ~ 3.0
+screenShake = 1.0
+#Quick zoom punch on impact.
+fovPunch = true
+#Show the BLACK FLASH title and combo counter.
+showTitle = true
+#Manga speed lines on impact.
+speedLines = true
+#Black lightning bolts in the world.
+worldBolts = true

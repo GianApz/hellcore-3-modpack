@@ -1,0 +1,13 @@
+name = "fancymenu_neoforge_3.11.2_MC_1.21.1"
+filename = "fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
+hash-format = "sha256"
+hash = "4f700ca20bbdac4d715ad0070addec1e2b6b1da386f59eabd8f101ca414697b1"
+
+[update]
+[update.modrinth]
+mod-id = "Wq5SjeWM"
+version = "5tFSgsvL"

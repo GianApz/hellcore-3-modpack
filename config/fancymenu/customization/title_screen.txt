@@ -1,0 +1,192 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797124600000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+menu_background {
+  background_type = video
+  instance_identifier = c1b2c3d4-0001-4000-8000-000000000001
+  show_background = true
+  source = [source:local]config/fancymenu/assets/hellcore_bg.mp4
+  loop = true
+  volume = 0.0
+  sound_source = master
+  parallax = false
+}
+
+element {
+  element_type = image
+  instance_identifier = c1b2c3d4-0002-4000-8000-000000000002
+  source = [source:local]config/fancymenu/assets/hellcore_logo.png
+  anchor_point = mid-centered
+  sticky_anchor = true
+  x = 0
+  y = -54
+  width = 280
+  height = 106
+  stay_on_screen = true
+  image_tint = #FFFFFF
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = a1b2c3d4-1111-4000-8000-000000000001
+  [executable_block:a1b2c3d4-2222-4000-8000-000000000001][type:generic] = [executables:a1b2c3d4-3333-4000-8000-000000000001;]
+  [executable_action_instance:a1b2c3d4-3333-4000-8000-000000000001][action_type:joinserver] = moltenstudios.servebeer.com:25565
+  button_element_executable_block_identifier = a1b2c3d4-2222-4000-8000-000000000001
+  label = Jugar
+  hoverlabel = §d» Jugar «
+  anchor_point = mid-centered
+  sticky_anchor = true
+  x = 0
+  y = 32
+  width = 200
+  height = 24
+  stay_on_screen = true
+  navigatable = true
+  restartbackgroundanimations = true
+  backgroundnormal = [source:local]config/fancymenu/assets/end_btn_normal.png
+  backgroundhovered = [source:local]config/fancymenu/assets/end_btn_hover.png
+  background_texture_inactive = [source:local]config/fancymenu/assets/end_btn_inactive.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 6
+  nine_slice_border_y = 6
+  underline_label_on_hover = false
+  transparent_background = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  is_hidden = false
+  anchor_point = mid-centered
+  sticky_anchor = true
+  x = -51
+  y = 60
+  width = 98
+  height = 20
+  label = Opciones
+  hoverlabel = §dOpciones
+  backgroundnormal = [source:local]config/fancymenu/assets/end_btn_normal.png
+  backgroundhovered = [source:local]config/fancymenu/assets/end_btn_hover.png
+  background_texture_inactive = [source:local]config/fancymenu/assets/end_btn_inactive.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 6
+  nine_slice_border_y = 6
+  underline_label_on_hover = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  is_hidden = false
+  anchor_point = mid-centered
+  sticky_anchor = true
+  x = 51
+  y = 60
+  width = 98
+  height = 20
+  label = Salir
+  hoverlabel = §dSalir
+  backgroundnormal = [source:local]config/fancymenu/assets/end_btn_normal.png
+  backgroundhovered = [source:local]config/fancymenu/assets/end_btn_hover.png
+  background_texture_inactive = [source:local]config/fancymenu/assets/end_btn_inactive.png
+  nine_slice_custom_background = true
+  nine_slice_border_x = 6
+  nine_slice_border_y = 6
+  underline_label_on_hover = false
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_playdemo_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_branding_widget
+  is_hidden = true
+  anchor_point = vanilla
+}

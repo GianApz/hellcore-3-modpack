@@ -1,0 +1,13 @@
+name = "watermedia-3.0.4"
+filename = "watermedia-3.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar"
+hash-format = "sha256"
+hash = "1dc4a334d421792baaf56eff7fac4e0f999bbd702be5a41ab8a0ab48b747680f"
+
+[update]
+[update.modrinth]
+mod-id = "G922NeHS"
+version = "Gx14WSSj"

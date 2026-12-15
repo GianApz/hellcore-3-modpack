@@ -1,0 +1,8 @@
+name = "hc3pau-1.0.0"
+filename = "hc3pau-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/hc3pau-1.0.0.jar"
+hash-format = "sha256"
+hash = "a8db2071deb73225ae59bb9fea6392419ba199919ec92601793844e38c4e8978"

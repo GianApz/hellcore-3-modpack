@@ -1,0 +1,13 @@
+name = "Hellcore 3"
+author = "Molten Studios"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "70a022023ca488b79897e04be2d89b9d7397fdfe4d1e6efbb8ef3bd3824bf67a"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

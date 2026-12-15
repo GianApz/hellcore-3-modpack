@@ -1,0 +1,8 @@
+name = "intro.mp4"
+filename = "intro.mp4"
+side = "client"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/config-intro.mp4"
+hash-format = "sha256"
+hash = "e36a0d6d4e98eb2cb13a0f5a0fe4a2cf3945718487e4322a4e50e3cb73f8d70a"

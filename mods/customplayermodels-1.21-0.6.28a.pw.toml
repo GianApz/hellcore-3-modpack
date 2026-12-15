@@ -1,0 +1,13 @@
+name = "CustomPlayerModels-1.21-0.6.28a"
+filename = "CustomPlayerModels-1.21-0.6.28a.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/h1E7sQNL/versions/MgXxTnW7/CustomPlayerModels-1.21-0.6.28a.jar"
+hash-format = "sha256"
+hash = "ac5138a80434b4ebb17afaf3039912ab02e527ff3559e5d8bf9a32717251ad1e"
+
+[update]
+[update.modrinth]
+mod-id = "h1E7sQNL"
+version = "MgXxTnW7"

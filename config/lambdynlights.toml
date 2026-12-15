@@ -1,0 +1,246 @@
+# LambDynamicLights configuration.
+# The dynamic lights mode
+mode = "fastest"
+# The chunk rebuild scheduler mode (immediate, culling).
+chunk_rebuild_scheduler = "culling"
+
+# Light sources settings.
+[light_sources]
+	# Enables water-sensitive light sources check. This means that water-sensitive items will not light up when submerged in water.
+	water_sensitive_check = true
+	# Enables dynamic lighting of beacon or end gateway beams.
+	beam = false
+	# Enables dynamic lighting of firefly particles from Firefly Bushes.
+	firefly = true
+	# Enables dynamic lighting for entities that have the Glowing effect.
+	glowing_effect = false
+	# Enable entities light source.
+	entities = false
+	# Enable first-person player light source.
+	self = true
+	# TNT lighting mode. May be off, simple or fancy.
+	tnt = "off"
+	# Enables dynamic lighting of the Warden's sonic boom attack particles.
+	sonic_boom = false
+	# Creeper lighting mode. May be off, simple or fancy.
+	creeper = "off"
+	# Enables dynamic lighting of Guardian's lasers. This also can be toggled off by disabling Guardian dynamic lighting.
+	guardian_laser = false
+
+			[light_sources.settings.entities.minecraft]
+				zombie_horse = true
+				axolotl = true
+				egg = true
+				zoglin = true
+				spawner_minecart = true
+				allay = true
+				llama = true
+				mule = true
+				bat = true
+				husk = true
+				camel = true
+				experience_bottle = true
+				rabbit = true
+				firework_rocket = true
+				silverfish = true
+				giant = true
+				drowned = true
+				item = true
+				goat = true
+				horse = true
+				vindicator = true
+				minecart = true
+				spectral_arrow = true
+				llama_spit = true
+				mooshroom = true
+				glow_item_frame = false
+				tnt = true
+				snowball = true
+				parrot = true
+				creeper = true
+				lightning_bolt = true
+				tadpole = true
+				ravager = true
+				evoker_fangs = true
+				chest_minecart = true
+				tropical_fish = true
+				slime = true
+				pillager = true
+				area_effect_cloud = true
+				blaze = true
+				piglin = true
+				end_crystal = true
+				endermite = true
+				ender_pearl = true
+				zombie = true
+				item_display = true
+				breeze_wind_charge = true
+				guardian = true
+				fireball = true
+				illusioner = true
+				eye_of_ender = true
+				wither_skull = true
+				wolf = true
+				block_display = true
+				tnt_minecart = true
+				zombie_villager = true
+				elder_guardian = true
+				chest_boat = true
+				boat = true
+				small_fireball = true
+				strider = true
+				cave_spider = true
+				cod = true
+				snow_golem = true
+				witch = true
+				spider = true
+				command_block_minecart = true
+				panda = true
+				bee = true
+				arrow = true
+				cow = true
+				magma_cube = true
+				pig = true
+				skeleton = true
+				frog = true
+				hoglin = true
+				armadillo = true
+				armor_stand = true
+				experience_orb = true
+				dolphin = true
+				stray = true
+				shulker = true
+				turtle = true
+				salmon = true
+				vex = true
+				wandering_trader = true
+				wither_skeleton = true
+				piglin_brute = true
+				breeze = true
+				ocelot = true
+				furnace_minecart = true
+				item_frame = true
+				phantom = true
+				ender_dragon = true
+				leash_knot = true
+				evoker = true
+				marker = true
+				glow_squid = true
+				warden = true
+				shulker_bullet = true
+				squid = true
+				enderman = true
+				dragon_fireball = true
+				chicken = true
+				sniffer = true
+				trader_llama = true
+				donkey = true
+				bogged = true
+				fox = true
+				iron_golem = true
+				zombified_piglin = true
+				cat = true
+				wind_charge = true
+				ghast = true
+				sheep = true
+				player = true
+				pufferfish = true
+				potion = true
+				trident = true
+				villager = true
+				ominous_item_spawner = true
+				skeleton_horse = true
+				fishing_bobber = true
+				text_display = true
+				polar_bear = true
+				hopper_minecart = true
+				falling_block = true
+				painting = true
+				interaction = true
+				wither = true
+
+			[light_sources.settings.entities.hc3pecados]
+				lujuria = true
+				gula = true
+				creeper_blanco = true
+				secuaz = true
+				avaricia = true
+				sin_projectile = true
+				ira = true
+				envidia = true
+				pereza = true
+				soberbia = true
+
+			[light_sources.settings.entities.hc3_garou]
+				bither = true
+				enderman_4d = true
+				light_beam = true
+				wither_pet = true
+				friendly_wither_skull = true
+				soul_fireball = true
+				sacred_grenade = true
+				fire = true
+				naginata = true
+				camera_shake = true
+
+			[light_sources.settings.entities.hellcore_the_third]
+				uriel_meteor = true
+				rayo_de_uriel = true
+				forces_waton = true
+				waton_de_la_raid = true
+				belcebu_projectile = true
+				invasion_waton = true
+				uriel_mine = true
+				rayo_sagrado_de_rangel = true
+				volcanic_crossbow_arrow = true
+				nexo_anillo_0 = true
+				nexo_anillo_2 = true
+				nexo_anillo_1 = true
+				mamon = true
+				asmodeo = true
+				belial = true
+				crimson_crossbow_arrow = true
+				uriel_thunder = true
+				nexo = true
+				nexo_anillo_3 = true
+				rangel = true
+				mamon_gold_bullet = true
+				storm_crossbow_arrow = true
+				uriel_black_hole = true
+				caliz = true
+				uriel_laser = true
+				belcebu = true
+				belfegor = true
+				sariel = true
+				mamon_gold_piercing_bullet = true
+				rangel_sword_bomb = true
+				lucifer = true
+				forces_victoria = true
+				leviatan = true
+				rampage_waton = true
+				uriel_pulse = true
+				glacial_crossbow_arrow = true
+				uriel_spiral = true
+				uriel_turret = true
+				uriel = true
+				uriel_rain = true
+				anillos_sagrados = true
+				asmodeum_spyke = true
+				holy_sigil = true
+				remiel = true
+				hunters_waton = true
+				lost_soul = true
+				rayo_torreta_uriel = true
+
+[debug]
+	active_dynamic_lighting_cells = false
+	display_dynamic_lighting_chunk_rebuild = false
+	display_behavior_bounding_box = false
+
+[adaptive_ticking]
+	# Reduces how often sources behind the camera get ticked.
+	background_sleep = true
+	# How far away (in chunks) until light sources get ticked less often.
+	slow = 5
+	# How far away (in chunks) until light sources get ticked even less often.
+	slower = 8

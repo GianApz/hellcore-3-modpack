@@ -1,0 +1,13 @@
+name = "drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1"
+filename = "drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/k3TlcLvL/versions/uXuaYpg4/drippyloadingscreen-earlywindow_neoforge_3.2.1_MC_1.21.1.jar"
+hash-format = "sha256"
+hash = "0af2e3fc29755b4b1e1d1ba53afa0b6a0c2f8ba1e1fb8e03da2046b67d74b5d6"
+
+[update]
+[update.modrinth]
+mod-id = "k3TlcLvL"
+version = "uXuaYpg4"

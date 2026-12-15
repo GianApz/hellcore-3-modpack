@@ -1,0 +1,8 @@
+name = "hellcore_bg.mp4"
+filename = "hellcore_bg.mp4"
+side = "client"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/config-hellcore_bg.mp4"
+hash-format = "sha256"
+hash = "4f01ea9bde521befe76728d85a58a80129c649d5256266f4829c29651ed50c9d"

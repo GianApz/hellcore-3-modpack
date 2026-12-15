@@ -1,0 +1,257 @@
+{
+  "_nota": "Edita los textos desde /hc3pau gui o este JSON y usa /hc3pau reload (solo OP).",
+  "muerte": {
+    "habilitar_en_muerte_jugador": true,
+    "cambiar_a_espectador": true,
+    "kickear_al_morir": true,
+    "banear_al_morir": true,
+    "sonido_on": true,
+    "sonido_volumen": 1.0,
+    "tiempo_espera_ticks": 100,
+    "duracion_animacion_ms": 4700,
+    "mensaje_propio": "&c%player% died!",
+    "mensaje_chat": "&4%player% ha muerto",
+    "mensaje_actionbar": "&4%player% ha muerto",
+    "mensaje_kick": "GG",
+    "mensaje_ban": "Moriste"
+  },
+  "ruletas": {
+    "duracion_animacion_ms": 4850,
+    "retraso_mensaje_ticks": 94,
+    "pantalla_fade_in_ticks": 10,
+    "pantalla_stay_ticks": 70,
+    "pantalla_fade_out_ticks": 20,
+    "sonido_ruleta_on": true,
+    "sonido_ruleta_volumen": 1.0,
+    "sonido_ding_on": true,
+    "sonido_ding_volumen": 1.0,
+    "colores": {
+      "amarilla": {
+        "titulo": "HELL-GUIDE:",
+        "mensaje": "Texto de prueba para ruletas del Conosafio 3",
+        "pantalla_on": false,
+        "pantalla_mostrar_subtitulo": true,
+        "pantalla_titulo": "",
+        "pantalla_subtitulo": ""
+      },
+      "azul": {
+        "titulo": "CAMBIO DE DIFICULTAD:",
+        "mensaje": "Texto de prueba para ruletas del Conosafio 3",
+        "pantalla_on": false,
+        "pantalla_mostrar_subtitulo": true,
+        "pantalla_titulo": "",
+        "pantalla_subtitulo": ""
+      },
+      "morada": {
+        "titulo": "MISIONES:",
+        "mensaje": "Texto de prueba para ruletas del Conosafio 3",
+        "pantalla_on": false,
+        "pantalla_mostrar_subtitulo": true,
+        "pantalla_titulo": "",
+        "pantalla_subtitulo": ""
+      },
+      "naranja": {
+        "titulo": "RECOMPENSAS:",
+        "mensaje": "Texto de prueba para ruletas del Conosafio 3",
+        "pantalla_on": false,
+        "pantalla_mostrar_subtitulo": true,
+        "pantalla_titulo": "",
+        "pantalla_subtitulo": ""
+      },
+      "roja": {
+        "titulo": "MOMENTO JEFE:",
+        "mensaje": "Texto de prueba para ruletas del Conosafio 3",
+        "pantalla_on": false,
+        "pantalla_mostrar_subtitulo": true,
+        "pantalla_titulo": "",
+        "pantalla_subtitulo": ""
+      },
+      "rosa": {
+        "titulo": "NEXO LIBERADOS:",
+        "mensaje": "Texto de prueba para ruletas del Conosafio 3",
+        "pantalla_on": false,
+        "pantalla_mostrar_subtitulo": true,
+        "pantalla_titulo": "",
+        "pantalla_subtitulo": ""
+      },
+      "acua": {
+        "titulo": "MISIÓN:",
+        "mensaje": "Texto de prueba para ruletas del Conosafio 3",
+        "pantalla_on": false,
+        "pantalla_mostrar_subtitulo": true,
+        "pantalla_titulo": "",
+        "pantalla_subtitulo": ""
+      },
+      "verde": {
+        "titulo": "NOTIFICACIONES:",
+        "mensaje": "Texto de prueba para ruletas del Conosafio 3",
+        "pantalla_on": false,
+        "pantalla_mostrar_subtitulo": true,
+        "pantalla_titulo": "",
+        "pantalla_subtitulo": ""
+      }
+    }
+  },
+  "efectos": {
+    "blanco_negro": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#FFFFFF",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "sepia": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#D2B48C",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "invertir": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#FFFFFF",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "pixelado": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#FFFFFF",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "miopia": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#000000",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "psicodelico": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#FF00FF",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "creeper": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#00FF00",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "arana": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#FFFFFF",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "hora_loca": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#FF00FF",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "vineta": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#000000",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "tunel": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#000000",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "sangre": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#AA0000",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "tinte": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#FF4444",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "estatica": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 0,
+      "color_hex": "#FFFFFF",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    },
+    "flash": {
+      "intensidad_pct": 80,
+      "duracion_segundos": 3,
+      "color_hex": "#FFFFFF",
+      "sonido_loop_on": true,
+      "dano_on": false,
+      "dano_cantidad": 1.0,
+      "dano_cada_segundos": 2.0,
+      "dano_puede_matar": false
+    }
+  },
+  "timer": {
+    "titulo": "TIEMPO RESTANTE",
+    "duracion_segundos": 300,
+    "color": "amarilla",
+    "skin": "obsidiana",
+    "icono": "reloj",
+    "sonar_al_terminar": true,
+    "ocultar_al_terminar": true,
+    "mensaje_al_terminar": ""
+  }
+}

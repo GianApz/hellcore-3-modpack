@@ -1,0 +1,8 @@
+name = "citresewn-neoforge-1.21.1-0"
+filename = "citresewn-neoforge-1.21.1-0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/citresewn-neoforge-1.21.1-0.jar"
+hash-format = "sha256"
+hash = "b0447d544c345acb958b611b1fe85d47d9c997a7c7e75a4a14266e8f7e95686f"

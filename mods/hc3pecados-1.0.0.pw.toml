@@ -1,0 +1,8 @@
+name = "hc3pecados-1.0.0"
+filename = "hc3pecados-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/hc3pecados-1.0.0.jar"
+hash-format = "sha256"
+hash = "7ec2045bfee7863b39ebb7560ea5b347f905f2b5104aacb576542cce1a3071b0"

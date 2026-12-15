@@ -1,0 +1,13 @@
+name = "polytone-1.21-5.3.8-neoforge"
+filename = "polytone-1.21-5.3.8-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3qAYkBMB/versions/Ty5Aowoi/polytone-1.21-5.3.8-neoforge.jar"
+hash-format = "sha256"
+hash = "7c78b6f425d84a85dc1dcdc6d2d00073fbe16f9de0217325467d9d218a5cd96d"
+
+[update]
+[update.modrinth]
+mod-id = "3qAYkBMB"
+version = "Ty5Aowoi"

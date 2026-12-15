@@ -1,0 +1,6 @@
+#Here you can choose which category of keys will be removed from the client once they enter the server
+#Examples: ["key.categories.gameplay", "key.categories.movement"]
+removeKeyCategory = []
+#Here you can choose which keys will be removed from the client once they enter the server
+#Examples: ["key.attack", "key.sneak"]
+removeKeys = []
