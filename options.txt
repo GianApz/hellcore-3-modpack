@@ -154,7 +154,7 @@ key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
 key_key.backpacked.open_backpack:key.keyboard.b
 key_key.backpacked.open_management:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
-soundCategory_master:0.0
+soundCategory_master:0.3134657836644592
 soundCategory_music:0.3215962441314553
 soundCategory_record:0.5052816901408451
 soundCategory_weather:0.6619718309859155
