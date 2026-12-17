@@ -1,8 +1,0 @@
-name = "hellcore the third Uriel musica 1 de 2"
-filename = "hellcore the third Uriel musica 1 de 2.jar"
-side = "both"
-
-[download]
-url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/hellcore-the-third-uriel-musica-1-de-2.jar"
-hash-format = "sha256"
-hash = "08eaf71454bd8ad1d8898df0512fd82902a2635c586286e7b7d61c2b9dd024ee"

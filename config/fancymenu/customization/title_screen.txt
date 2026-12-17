@@ -14,7 +14,7 @@ layout-meta {
 
 customization {
   action = backgroundoptions
-  keepaspectratio = false
+  keepaspectratio = true
 }
 
 menu_background {
@@ -24,7 +24,7 @@ menu_background {
   image_path = [source:local]config/fancymenu/assets/hellcore_bg.png
   repeat_texture = false
   slide = false
-  parallax = false
+  parallax = true
   restart_animated_on_menu_load = true
 }
 
@@ -35,9 +35,9 @@ element {
   anchor_point = mid-centered
   sticky_anchor = true
   x = 0
-  y = -54
-  width = 280
-  height = 106
+  y = -68
+  width = 270
+  height = 102
   stay_on_screen = true
   image_tint = #FFFFFF
   repeat_texture = false
@@ -63,7 +63,7 @@ element {
   anchor_point = mid-centered
   sticky_anchor = true
   x = 0
-  y = 32
+  y = 40
   width = 200
   height = 24
   stay_on_screen = true
@@ -86,7 +86,7 @@ vanilla_button {
   anchor_point = mid-centered
   sticky_anchor = true
   x = -51
-  y = 60
+  y = 68
   width = 98
   height = 20
   label = Opciones
@@ -107,7 +107,7 @@ vanilla_button {
   anchor_point = mid-centered
   sticky_anchor = true
   x = 51
-  y = 60
+  y = 68
   width = 98
   height = 20
   label = Salir

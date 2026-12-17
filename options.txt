@@ -171,3 +171,7 @@ modelPart_right_sleeve:true
 modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
+key_key.ok_zoomer.reset_zoom:key.keyboard.unknown
+key_key.ok_zoomer.zoom:key.keyboard.c
+key_key.ok_zoomer.increase_zoom:key.keyboard.unknown
+key_key.ok_zoomer.decrease_zoom:key.keyboard.unknown

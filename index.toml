@@ -77,13 +77,11 @@ preserve = true
 
 [[files]]
 file = "config/drippyloadingscreen/early_loading_startup_profile.properties"
-hash = "16b01c2f8789c8f17083b096530911716d00b7281114daa4677cb55b016f7b1d"
-preserve = true
+hash = "cfddd039f5fdf4f88e340d9d6c813cd9419176460a7ba75e13368b0f03964e61"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
 hash = "a5cd8a7389550af6351e0a674acb891d01823ca9f1fe2fc2a7f7825eaa09fe62"
-preserve = true
 
 [[files]]
 file = "config/dynamic_fps.json"
@@ -128,134 +126,112 @@ preserve = true
 [[files]]
 file = "config/fancymenu/assets/end_btn_hover.png"
 hash = "54c056ea6a941c584bc37a268a1be7a1bd29b864e8924e86a73dc08c297a308c"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/assets/end_btn_inactive.png"
 hash = "772a66af5b882c68e22555497fb0874ad8d71241fb01a0c34b0301de604155e9"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/assets/end_btn_normal.png"
 hash = "237b4a0d4e04ec08d359484cf79ad5b9d00066c99a685eac0455d28207272067"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/assets/hellcore_bg.png"
-hash = "30ef84f0d89a99ae0a4dbd13e60b03302a020a9263d82ed9424c0d19f9984e30"
-preserve = true
+hash = "168fe1b72e6e60ef4c277012ee71f30b7ae3e9211f518f33dd2443c0311a9e9a"
 
 [[files]]
 file = "config/fancymenu/assets/hellcore_bg.pw.toml"
 hash = "768b885113a8420484ddbd0f3a8497dbb82e2367829e94558854fb2b3b89aa1b"
 metafile = true
-preserve = true
 
 [[files]]
 file = "config/fancymenu/assets/hellcore_logo.png"
 hash = "b0421efd71fee59c4acde0a01b07bb1802f964c0da4d01f0e94d45e76bef2704"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/assets/intro.pw.toml"
 hash = "a0feba7f8c050d07551d86916db0818578f22a5e8cb4d44339dfa1e14fc55aaf"
 metafile = true
-preserve = true
 
 [[files]]
 file = "config/fancymenu/assets/molten_studios.png"
 hash = "47c8b5f085272bc536c090bb3b0a6649425f95c686389994b29a3883845c0756"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
 hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
 hash = "ae1922ff3e34481bfeb856e8b0be55c51168ba9a7bb404f38aca4ee8d6f5bbce"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/customization/drippy_loading_overlay.txt"
 hash = "4179ddfee77f1b3b913c81de7778f61e1923e5012e5241d0581b6943c245260f"
-preserve = true
+
+[[files]]
+file = "config/fancymenu/customization/pause_screen.txt"
+hash = "1af27bc62c382fd477ba6966a71bdbf1d51466a267d5a7c476e483bfced92eeb"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen.txt"
-hash = "95a3c0a5d8a87b39286bdb25166bef21da3ea63c00e2a90d975ad58287f81285"
-preserve = true
+hash = "063f3d9cf1f0f60a832448a048ea76e20c3ad2f13165e981999f2ea715af3991"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
 hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/normalized_scroll_screens.json"
 hash = "9bdd808b0e3e8a7fa3f0f3b543da5905e53cf20b5bceff2a8eac542d5fec56e1"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/options.txt"
 hash = "3c3ae899927f5159828a39db0b5002c9be917f266f432679db1899c1b6cd3a6a"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
 hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/ui_themes/cozy_campfire.json"
 hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/ui_themes/dark.json"
 hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/ui_themes/dark_high_contrast.json"
 hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/ui_themes/light.json"
 hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/ui_themes/light_high_contrast.json"
 hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/ui_themes/pumpkin_soup.json"
 hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/ui_themes/purple_void.json"
 hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/ui_themes/spooky_season.json"
 hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
-preserve = true
 
 [[files]]
 file = "config/fancymenu/video_element_controller_metas.json"
 hash = "5f25e110c1f3b6068ed062d4396b3020177dfc95332229b2b069c89bed18bf24"
-preserve = true
 
 [[files]]
 file = "config/farsight.json"
@@ -299,7 +275,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "c52a851fbee535b936de3240f5b5a3946707a1e5a5dff0669849257336fae8ab"
+hash = "d3a6e488865f5b01b0c6f5327eecc91ad5744fba794bcfa7ee87cac3dec15ba9"
 preserve = true
 
 [[files]]
@@ -584,7 +560,7 @@ metafile = true
 
 [[files]]
 file = "mods/guidebook-1.0.0.pw.toml"
-hash = "adf0bbf26a6be2e88622137ee5096610f5b45dff96c2ba34bf49a1ba0efac692"
+hash = "f3eb496d0933ba62fa7fae0bd2363edcfcdd95f77d85ed888a50a47b71f4c990"
 metafile = true
 
 [[files]]
@@ -608,8 +584,8 @@ hash = "c39ea1296c94c3a6db9d73638d6bb7362ee62ef4657083ef66c4963988734d38"
 metafile = true
 
 [[files]]
-file = "mods/hellcore-the-third-uriel-musica-1-de-2.pw.toml"
-hash = "7b01092261170ce96f8aa953170e08a97ec03120ab8b8ef901f38d2258e93948"
+file = "mods/hellcore-the-third-2.pw.toml"
+hash = "d640c533639ad170d993e0d0f7b175d68408735f61f632083998de44a11f4e5d"
 metafile = true
 
 [[files]]
@@ -714,7 +690,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "0a381af280891ebd4d0e8b3bb8cd67acccb3dce4fed074f1ff4ddf51506e1a46"
+hash = "d5e497949d7ba573f5d28afd1c4439ef76eafb755516a8ac920dbf8bc831e5e0"
 preserve = true
 
 [[files]]
