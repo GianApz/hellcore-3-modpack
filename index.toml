@@ -77,7 +77,7 @@ preserve = true
 
 [[files]]
 file = "config/drippyloadingscreen/early_loading_startup_profile.properties"
-hash = "1246730ae5a8ef573b0cf506df9e22ffdc9732bc70e4a783ea40f0626af20f94"
+hash = "fa5ebb12a76226d3a9335dc0e62f22c815b95862bbd5b9830b3186e221b3bd02"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
@@ -250,7 +250,7 @@ preserve = true
 
 [[files]]
 file = "config/guidebook_known_unlocked.txt"
-hash = "1f1eca1dbfc42a22817697d98695c96978602ce30e50020b5ade1cf15fa4bd28"
+hash = "45f122d0626bdbada5e3b56658f50ecc0c8dc4aff83e5420e3dc1edc889abe8f"
 preserve = true
 
 [[files]]
@@ -285,7 +285,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "f0520521293873e2a7770c7f729cb9d242bdebb30e5724c2406cb07f09e0ea36"
+hash = "95f239f0608df7ad570c54c191902c9053d779e61a379d3089d8152ad005aa6e"
 preserve = true
 
 [[files]]
@@ -526,6 +526,11 @@ metafile = true
 [[files]]
 file = "mods/dynamic-fps-3.11.4-minecraft-1.21.0-neoforge.pw.toml"
 hash = "3fa503dffb45aefa8dee21b6327eb53833cbc25a7e797ff91232d6e1fafaee37"
+metafile = true
+
+[[files]]
+file = "mods/elevatorid-neoforge-1.21.1-1.11.4.pw.toml"
+hash = "5e1fb4ea5d085c77986867fe291016d4b98ed5999b368c2a1a3f8f5c1832576c"
 metafile = true
 
 [[files]]

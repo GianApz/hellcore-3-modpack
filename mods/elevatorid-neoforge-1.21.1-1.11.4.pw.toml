@@ -1,0 +1,8 @@
+name = "elevatorid-neoforge-1.21.1-1.11.4"
+filename = "elevatorid-neoforge-1.21.1-1.11.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/elevatorid-neoforge-1.21.1-1.11.4.jar"
+hash-format = "sha256"
+hash = "d816487b80865eed3cb537a416f2908670bf9695c32bd9c1361d5a52509530fa"
