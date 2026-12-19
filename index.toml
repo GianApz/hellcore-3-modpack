@@ -575,7 +575,7 @@ metafile = true
 
 [[files]]
 file = "mods/hc3_garou-1.21.1-1.0.1.pw.toml"
-hash = "d7299a7cccb90a4b963404f1274a6ff021b47f95f98ad573ea940ff7064998a7"
+hash = "cd72760f067a8c785a4a0c6b3c785661cb23a9a2dbcd3875132f95a3fbfbf73a"
 metafile = true
 
 [[files]]
@@ -591,6 +591,11 @@ metafile = true
 [[files]]
 file = "mods/hc3recomp-1.0.0.pw.toml"
 hash = "c39ea1296c94c3a6db9d73638d6bb7362ee62ef4657083ef66c4963988734d38"
+metafile = true
+
+[[files]]
+file = "mods/hc3tiempo-1.0.0.pw.toml"
+hash = "765b63f116bcf2f8816229c3577d3438c8968b8225016a2c035cf85309e1dc92"
 metafile = true
 
 [[files]]
@@ -700,7 +705,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "0a381af280891ebd4d0e8b3bb8cd67acccb3dce4fed074f1ff4ddf51506e1a46"
+hash = "01e43d7208771a0ae301ab8486bdace2f5c3f2bfca712c52cdf22f26428c8280"
 preserve = true
 
 [[files]]
