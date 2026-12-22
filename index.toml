@@ -599,8 +599,8 @@ hash = "c39ea1296c94c3a6db9d73638d6bb7362ee62ef4657083ef66c4963988734d38"
 metafile = true
 
 [[files]]
-file = "mods/hc3tiempo-1.0.0.pw.toml"
-hash = "765b63f116bcf2f8816229c3577d3438c8968b8225016a2c035cf85309e1dc92"
+file = "mods/hc3tiempo-1.1.0.pw.toml"
+hash = "1a45ab23a7bafb85472fda9d2f50bc4087582b7e11ea639f77be58e339849528"
 metafile = true
 
 [[files]]
