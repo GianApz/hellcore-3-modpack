@@ -584,8 +584,8 @@ hash = "f3eb496d0933ba62fa7fae0bd2363edcfcdd95f77d85ed888a50a47b71f4c990"
 metafile = true
 
 [[files]]
-file = "mods/hc3_garou-1.21.1-1.1.pw.toml"
-hash = "5c53b247dbfb79d3b93d3bd1f06dc88f211f8239ac2909d7a787a2a34ec860c5"
+file = "mods/hc3_garou-1.21.1-1.1.1.pw.toml"
+hash = "533c00aa9960feb6c07017097d55cc06e218b3db4e91bcb61e615931810a0f07"
 metafile = true
 
 [[files]]
