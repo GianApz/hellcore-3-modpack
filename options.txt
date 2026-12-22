@@ -146,6 +146,7 @@ key_iris.keybind.reload:key.keyboard.r
 key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.o
 key_iris.keybind.wireframe:key.keyboard.unknown
+key_key.hc3misiones.open:key.keyboard.j
 key_key.curios.open.desc:key.keyboard.g
 key_key.hc3recomp.open_book:key.keyboard.k
 key_key.blackflash.strike:key.keyboard.unknown
@@ -171,7 +172,3 @@ modelPart_right_sleeve:true
 modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
-key_key.ok_zoomer.zoom:key.keyboard.c
-key_key.ok_zoomer.decrease_zoom:key.keyboard.unknown
-key_key.ok_zoomer.increase_zoom:key.keyboard.unknown
-key_key.ok_zoomer.reset_zoom:key.keyboard.unknown
