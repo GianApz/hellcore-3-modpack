@@ -77,7 +77,7 @@ preserve = true
 
 [[files]]
 file = "config/drippyloadingscreen/early_loading_startup_profile.properties"
-hash = "d53e1a5382e7b9afcadf360b0093b2900ee69052a05d1a958742a5824558fcad"
+hash = "4db8e84f3ad65304a062c09c4a72726026dc9c0b9b4341e24e67e48216cce3b7"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
@@ -290,7 +290,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "0c0a1caf69a5dba79f9ba3c588df4d4ec1381daf76d3717d14e3913802a61500"
+hash = "9d43bf5c1d64aae37b6296b863d829f30b91deeb5548857b44004c42c07dfb8f"
 preserve = true
 
 [[files]]
@@ -589,8 +589,8 @@ hash = "5c53b247dbfb79d3b93d3bd1f06dc88f211f8239ac2909d7a787a2a34ec860c5"
 metafile = true
 
 [[files]]
-file = "mods/hc3misiones-1.0.0.pw.toml"
-hash = "88c47733f577ffc992b10f3ac050ec960c48b63b0509c4662880e221a3691275"
+file = "mods/hc3misiones-1.0.1.pw.toml"
+hash = "05e284cd8ab7bf9065b3afeb8ad7f61a5f41e583634744858ea79cf6ee3f04d3"
 metafile = true
 
 [[files]]
