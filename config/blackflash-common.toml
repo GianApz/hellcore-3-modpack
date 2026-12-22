@@ -1,7 +1,7 @@
 #Enable the Black Flash mechanic.
 enabled = true
 #Chance (0-1) that a full-strength melee hit opens the timing ring.
-# Default: 0.025
+# Default: 0.03
 # Range: 0.0 ~ 1.0
 triggerChance = 0.025
 #Chance (0-1) while you are in the Zone (after landing a Black Flash).

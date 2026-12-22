@@ -1,0 +1,138 @@
+[
+  {
+    "id": "diaria_creeper_blanco",
+    "title": "Cazador Blanco",
+    "description": "Elimina 5 Creepers Blancos en el Overworld.",
+    "category": "DIARIA",
+    "type": "KILL",
+    "targetId": "hc3pecados:creeper_blanco",
+    "goal": 5,
+    "hc3recompId": "",
+    "extraMinutes": 10,
+    "rewardItems": [
+      {
+        "itemId": "minecraft:diamond",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "diaria_diamantes",
+    "title": "Minero Profundo",
+    "description": "Mina 8 menas de diamante de pizarra profunda.",
+    "category": "DIARIA",
+    "type": "MINE",
+    "targetId": "minecraft:deepslate_diamond_ore",
+    "goal": 8,
+    "hc3recompId": "",
+    "extraMinutes": 10,
+    "rewardItems": [
+      {
+        "itemId": "minecraft:golden_apple",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "diaria_esmeraldas",
+    "title": "Tributo de Esmeraldas",
+    "description": "Entrega 16 esmeraldas desde tu inventario.",
+    "category": "DIARIA",
+    "type": "SUBMIT",
+    "targetId": "minecraft:emerald",
+    "goal": 16,
+    "hc3recompId": "",
+    "extraMinutes": 15,
+    "rewardItems": [
+      {
+        "itemId": "minecraft:experience_bottle",
+        "count": 16
+      }
+    ]
+  },
+  {
+    "id": "diaria_phantoms",
+    "title": "Caza Nocturna",
+    "description": "Elimina 6 Phantoms nocturnos.",
+    "category": "DIARIA",
+    "type": "KILL",
+    "targetId": "minecraft:phantom",
+    "goal": 6,
+    "hc3recompId": "",
+    "extraMinutes": 10,
+    "rewardItems": [
+      {
+        "itemId": "minecraft:phantom_membrane",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "progreso_pecado_ira",
+    "title": "Furia Controlada",
+    "description": "Derrota al Pecado de la Ira.",
+    "category": "PROGRESO",
+    "type": "KILL",
+    "targetId": "hc3pecados:ira",
+    "goal": 1,
+    "hc3recompId": "",
+    "extraMinutes": 20,
+    "rewardItems": [
+      {
+        "itemId": "minecraft:totem_of_undying",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "progreso_lucifer",
+    "title": "Senor del Infierno",
+    "description": "Derrota a Lucifer de Hellcore.",
+    "category": "PROGRESO",
+    "type": "KILL",
+    "targetId": "hellcore_the_third:lucifer",
+    "goal": 1,
+    "hc3recompId": "",
+    "extraMinutes": 30,
+    "rewardItems": [
+      {
+        "itemId": "minecraft:netherite_ingot",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "progreso_uriel",
+    "title": "Juez Celestial",
+    "description": "Derrota a Uriel de Hellcore.",
+    "category": "PROGRESO",
+    "type": "KILL",
+    "targetId": "hellcore_the_third:uriel",
+    "goal": 1,
+    "hc3recompId": "",
+    "extraMinutes": 30,
+    "rewardItems": [
+      {
+        "itemId": "minecraft:enchanted_golden_apple",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "progreso_wither",
+    "title": "Cazador del Wither",
+    "description": "Derrota a un Wither.",
+    "category": "PROGRESO",
+    "type": "KILL",
+    "targetId": "minecraft:wither",
+    "goal": 1,
+    "hc3recompId": "",
+    "extraMinutes": 20,
+    "rewardItems": [
+      {
+        "itemId": "minecraft:emerald",
+        "count": 16
+      }
+    ]
+  }
+]
