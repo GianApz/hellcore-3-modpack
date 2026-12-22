@@ -1,8 +1,0 @@
-name = "hc3misiones-1.8.0"
-filename = "hc3misiones-1.8.0.jar"
-side = "both"
-
-[download]
-url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/hc3misiones-1.8.0.jar"
-hash-format = "sha256"
-hash = "09361d0bd8802c2daeb941fba65b00bb1e8aa33874eddb72864e819c778489c2"
