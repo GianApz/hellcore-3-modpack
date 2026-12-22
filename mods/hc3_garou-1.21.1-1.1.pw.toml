@@ -1,0 +1,8 @@
+name = "hc3_garou-1.21.1-1.1"
+filename = "hc3_garou-1.21.1-1.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/hc3_garou-1.21.1-1.1.jar"
+hash-format = "sha256"
+hash = "9d96c1ed75b6789ae8a4a20ccc1593d5372cc4915340cc2c6fd4bcf743085692"
