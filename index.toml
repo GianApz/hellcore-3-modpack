@@ -77,7 +77,7 @@ preserve = true
 
 [[files]]
 file = "config/drippyloadingscreen/early_loading_startup_profile.properties"
-hash = "4db8e84f3ad65304a062c09c4a72726026dc9c0b9b4341e24e67e48216cce3b7"
+hash = "ea8d34552e343a2028e85979ccc519e812bcb008e7cb7c4954e12c41a8d2c927"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
@@ -250,17 +250,17 @@ preserve = true
 
 [[files]]
 file = "config/guidebook_known_unlocked.txt"
-hash = "45f122d0626bdbada5e3b56658f50ecc0c8dc4aff83e5420e3dc1edc889abe8f"
+hash = "363dd841167b5c99721ad7a1dcc812bb8d8bd44e1dd9165315fad7e42d226c1e"
 preserve = true
 
 [[files]]
 file = "config/guidebook_seen.txt"
-hash = "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+hash = "d2102cec3b2e391f9d97fd7a4a36e0956882688c72df0cd43991f02193e35790"
 preserve = true
 
 [[files]]
 file = "config/guidebook_tab_notices_seen.txt"
-hash = "b1f11a31a125dff94cc767da68c853054dc457d2ce40568a299e25d8bcb09bdc"
+hash = "8baac76b20f408f9936bca8a1437c7e383d73dd0836a4beecd611dc24c439521"
 preserve = true
 
 [[files]]
@@ -290,7 +290,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "9d43bf5c1d64aae37b6296b863d829f30b91deeb5548857b44004c42c07dfb8f"
+hash = "e1f6d2deef622e7802c3abed7cdecbdae44f3f5d4488eedfc3f046e4fffca57a"
 preserve = true
 
 [[files]]
@@ -589,8 +589,8 @@ hash = "5c53b247dbfb79d3b93d3bd1f06dc88f211f8239ac2909d7a787a2a34ec860c5"
 metafile = true
 
 [[files]]
-file = "mods/hc3misiones-1.0.1.pw.toml"
-hash = "05e284cd8ab7bf9065b3afeb8ad7f61a5f41e583634744858ea79cf6ee3f04d3"
+file = "mods/hc3misiones-1.3.0.pw.toml"
+hash = "c672b9840ba56ffc53006934aee38fc4d8b8a46218233ef20c7cb1e3c43871d0"
 metafile = true
 
 [[files]]
@@ -609,8 +609,8 @@ hash = "c39ea1296c94c3a6db9d73638d6bb7362ee62ef4657083ef66c4963988734d38"
 metafile = true
 
 [[files]]
-file = "mods/hc3tiempo-1.2.0.pw.toml"
-hash = "0dc4f1f7568251eb3544e3874652ce41f022a6d06c949bdadc273892f2d28540"
+file = "mods/hc3tiempo-1.3.1.pw.toml"
+hash = "86cb5608a3b1ec9c9a26b250509794aa8faba030787a4beffc470916227fe3b6"
 metafile = true
 
 [[files]]
