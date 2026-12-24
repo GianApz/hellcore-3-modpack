@@ -589,8 +589,8 @@ hash = "c4a6b0026dfd7c7dd9751c27edfdfcc3e8e6ceec031aab5462fe1115c100052a"
 metafile = true
 
 [[files]]
-file = "mods/hc3misiones-2.1.2.pw.toml"
-hash = "24f6a7f9bc3e2a4df1f9945620ab1c48613eb439c44d312a92617477b3b8551d"
+file = "mods/hc3misiones-2.2.0.pw.toml"
+hash = "8e31ad25cb9870fade9e14e8daa431a2b8379c2c7a08d599ae57aaed8e54df7b"
 metafile = true
 
 [[files]]
