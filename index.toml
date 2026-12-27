@@ -77,7 +77,7 @@ preserve = true
 
 [[files]]
 file = "config/drippyloadingscreen/early_loading_startup_profile.properties"
-hash = "bcaf18fccdbc61f4ca76cf92873df9803c1e3a74f7a8faedfebab9c5c3c62880"
+hash = "c61cd5d4c1c66c604d884a8de7641e096bfe8d24ea27b28c6ed57ee07a1560c9"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
@@ -250,7 +250,7 @@ preserve = true
 
 [[files]]
 file = "config/guidebook_known_unlocked.txt"
-hash = "0f5f6537bc527ce9aa11d1a51d2086ce91ba68014e919d65453bafa61c91540a"
+hash = "075989edd7d57a694960d5d3c8bc45c0465b52fca6326d8935fa9fe5eff8d945"
 preserve = true
 
 [[files]]
@@ -290,7 +290,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "2bb4a73d57c69ff8837072e8215eaaf27c0fe00484bf45af010d3f824d35c557"
+hash = "fb41644c1fe74235406c17a984c598b36e05f29cef93d3fcee74856c0639f59e"
 preserve = true
 
 [[files]]
@@ -579,18 +579,18 @@ hash = "1c357fb43adee95d9fa146bac9b81810e2b9a3e62490f361ed76e03fe60bc04b"
 metafile = true
 
 [[files]]
-file = "mods/guidebook-1.0.0.pw.toml"
-hash = "f3eb496d0933ba62fa7fae0bd2363edcfcdd95f77d85ed888a50a47b71f4c990"
+file = "mods/guidebook-1.0.1.pw.toml"
+hash = "7e114a3e30c1e812a285ce29ade2088bc60e8b25da73b99103f69c938c9a4cad"
 metafile = true
 
 [[files]]
-file = "mods/hc3_garou-1.21.1-1.1.4.pw.toml"
-hash = "c4a6b0026dfd7c7dd9751c27edfdfcc3e8e6ceec031aab5462fe1115c100052a"
+file = "mods/hc3_garou-1.21.1-1.1.6.pw.toml"
+hash = "0e0baf9f8f1482d30f8482117e77d53b0a1e6c5405784e0b3438b40ca8926fb2"
 metafile = true
 
 [[files]]
-file = "mods/hc3misiones-2.2.0.pw.toml"
-hash = "8e31ad25cb9870fade9e14e8daa431a2b8379c2c7a08d599ae57aaed8e54df7b"
+file = "mods/hc3misiones-2.3.0.pw.toml"
+hash = "7ca5930c37d500171abde9aa257ff4af2be77f71e72c729078513935cd35f3f9"
 metafile = true
 
 [[files]]
@@ -684,6 +684,16 @@ hash = "2dbb433657c5a76bd305c5d9cece99371e1b69342a7eea801762429ef6cc74b2"
 metafile = true
 
 [[files]]
+file = "mods/pv-addon-broadcast-1.1.1.pw.toml"
+hash = "9af343566e07c9dab49a09221614371bbf55edb95cd5b0c540fb95789a503cd8"
+metafile = true
+
+[[files]]
+file = "mods/pv-addon-sculk-1.1.0.pw.toml"
+hash = "2c4ecfcdef3c01b94ea4b85ee449eef779c1eb231cdf187d4cbc81489f03a350"
+metafile = true
+
+[[files]]
 file = "mods/reeses-sodium-options-neoforge-2.2.6-mc1.21.1.pw.toml"
 hash = "a131facff80de8a0e1eaa5b4d3614c6cbb8c20c02e667f89c6c8ddf557fe755e"
 metafile = true
@@ -720,7 +730,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "9f1dde058e6b9b5cedfcb5a5fcbec402865126d100e68360dd48303b53ee69fa"
+hash = "56409a5a11e7a000e8eca31eb29bcdda993c9ecfb42fe2b7ac6a41cc3a44985c"
 preserve = true
 
 [[files]]

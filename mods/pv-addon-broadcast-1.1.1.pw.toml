@@ -1,0 +1,13 @@
+name = "pv-addon-broadcast-1.1.1"
+filename = "pv-addon-broadcast-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZI9h3Y7k/versions/cOSaDzt7/pv-addon-broadcast-1.1.1.jar"
+hash-format = "sha256"
+hash = "9f5973d8439466bde4a488345fc324b655b9ec507144aeae85c0bdaefb31e3b6"
+
+[update]
+[update.modrinth]
+mod-id = "ZI9h3Y7k"
+version = "cOSaDzt7"

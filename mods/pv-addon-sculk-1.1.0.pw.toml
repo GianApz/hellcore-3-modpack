@@ -1,0 +1,13 @@
+name = "pv-addon-sculk-1.1.0"
+filename = "pv-addon-sculk-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7dI2zrDy/versions/HmseAzbt/pv-addon-sculk-1.1.0.jar"
+hash-format = "sha256"
+hash = "6e3c195c976be29d20e37ea3e8dcb489342c813e84e9c3561b39cfe0a543228f"
+
+[update]
+[update.modrinth]
+mod-id = "7dI2zrDy"
+version = "HmseAzbt"

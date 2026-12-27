@@ -1,0 +1,8 @@
+name = "guidebook-1.0.1"
+filename = "guidebook-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/guidebook-1.0.1.jar"
+hash-format = "sha256"
+hash = "858a3d9b83ac9a4a92a3f08cb3ccd3d2d2478f77b9ab345ab377106a9c8251e7"
