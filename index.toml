@@ -489,6 +489,11 @@ hash = "e6d60aeb0a5befef4fecb1540d07b242aa6fa16a181b21b489d771c86a7cdb84"
 metafile = true
 
 [[files]]
+file = "mods/beatlamp-neoforge-1.21.1-1.2.2.pw.toml"
+hash = "117a874293a4eb61870b646f6a46bf9560281539808e0bfcfb089340a171f1d6"
+metafile = true
+
+[[files]]
 file = "mods/blackflash-1.0.0.pw.toml"
 hash = "9a206ac5df93e32abd9ed5cc1aa34f59ef4984b832aed3e769b7a731ba4dec61"
 metafile = true
@@ -536,6 +541,11 @@ metafile = true
 [[files]]
 file = "mods/elevatorid-neoforge-1.21.1-1.11.4.pw.toml"
 hash = "5e1fb4ea5d085c77986867fe291016d4b98ed5999b368c2a1a3f8f5c1832576c"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft-for-mc1.21.1-2.4.12-neoforge.pw.toml"
+hash = "f9aef0afdd4c59fe6dccb3c409035e306b59404f9677295fde326bb1dd3a9636"
 metafile = true
 
 [[files]]
@@ -711,6 +721,11 @@ metafile = true
 [[files]]
 file = "mods/sodium-neoforge-0.8.13-mc1.21.1.pw.toml"
 hash = "fe95e853f4aaa07a9e6f8b8b3471a82414fd97ac5d2893ce486bebe3277a0983"
+metafile = true
+
+[[files]]
+file = "mods/waterframes-neoforge-mc1.21.1-v3.0.0-alpha.2.pw.toml"
+hash = "f2224b7c9bac748370725fb7131a6c57b6619779c082a43c819fcf5e4c18fcbf"
 metafile = true
 
 [[files]]
