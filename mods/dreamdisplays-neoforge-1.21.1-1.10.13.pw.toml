@@ -1,0 +1,13 @@
+name = "dreamdisplays-neoforge-1.21.1-1.10.13"
+filename = "dreamdisplays-neoforge-1.21.1-1.10.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4IIKQyBu/versions/oMtnoZUG/dreamdisplays-neoforge-1.21.1-1.10.13.jar"
+hash-format = "sha256"
+hash = "033c3de223df2d60d1f66c6960f23f4a311952bfcac4adb1c62565b47f0bdf45"
+
+[update]
+[update.modrinth]
+mod-id = "4IIKQyBu"
+version = "oMtnoZUG"

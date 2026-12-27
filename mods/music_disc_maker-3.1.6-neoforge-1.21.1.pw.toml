@@ -1,0 +1,8 @@
+name = "music_disc_maker-3.1.6-neoforge-1.21.1"
+filename = "music_disc_maker-3.1.6-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/music_disc_maker-3.1.6-neoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "b26ce7a37fdd38a24740dff4cd69240e97ff7f5765e08d8cf53846759c7fd436"

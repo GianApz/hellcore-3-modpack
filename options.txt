@@ -146,7 +146,10 @@ key_iris.keybind.reload:key.keyboard.r
 key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.o
 key_iris.keybind.wireframe:key.keyboard.unknown
+key_key.beatlamp.open_settings:key.keyboard.o
 key_key.hc3misiones.open:key.keyboard.j
+key_key.emotecraft.fastchoose:key.keyboard.b
+key_key.emotecraft.stop:key.keyboard.unknown
 key_key.curios.open.desc:key.keyboard.g
 key_key.hc3recomp.open_book:key.keyboard.k
 key_key.blackflash.strike:key.keyboard.unknown
@@ -155,11 +158,11 @@ key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
 key_key.backpacked.open_backpack:key.keyboard.b
 key_key.backpacked.open_management:key.keyboard.unknown
 key_key.entityculling.toggle:key.keyboard.unknown
-soundCategory_master:0.11920529801324503
-soundCategory_music:0.03990610328638491
-soundCategory_record:0.5052816901408451
+soundCategory_master:0.5927152317880795
+soundCategory_music:0.448356807511737
+soundCategory_record:1.0
 soundCategory_weather:0.6619718309859155
-soundCategory_block:0.5651408450704225
+soundCategory_block:0.7582159624413147
 soundCategory_hostile:1.0
 soundCategory_neutral:1.0
 soundCategory_player:1.0
