@@ -86,8 +86,313 @@ hash = "ec7a706b19a8f16f1498d9ed935f6203629e3b837d5c8437433f001b4b68cdd8"
 preserve = true
 
 [[files]]
+file = "config/dreamdisplays/client-display-settings.json"
+hash = "dce0d14ddc357482dc77b51e1cae79d6cb4d8619e13cba4a88660b20c6ea38eb"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/config.toml"
+hash = "33aab22ba1af1f6dd8e0c669a7ac367e89f5dce3c0e78590acd4a461740d238a"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/config.yml"
+hash = "5a6573880295451047c5a96f2ac6e924acc859f040549f3577597291f8905ea9"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/be.json"
+hash = "8954d7538bcab8049120bb56b3f94abbbed4944469b711ac2610ec622e313d81"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/cs.json"
+hash = "7296b3b25b0d5b89ec8bcbd9768109cad9d27a27aa2716e130959bb7b8654561"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/de.json"
+hash = "4fd7c2e99c478a0dc51951f0ef42c9060d2ac3e8c215740d5bbb5d8d63f71ff2"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/en.json"
+hash = "06d1a5692fbf3dffd0248a88b497e7cc99efaaa01f2cfb3ccc8d32b55080c732"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/es.json"
+hash = "c1e63239c126924131ca6f2a4d4496dac371f01d941c10c5628059c4bb929aad"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/fr.json"
+hash = "2f4b3bc801cf6a3869108fb575e47ef6d85c27f8d679131ce9528688b267e5d7"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/he.json"
+hash = "2dce563611a7ca527fd941c688959481c38080d0c8d819b13e3c175ec7db4736"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/it.json"
+hash = "f3142972a2c72b90fdc07e7f79cb6a03928197f674b2f2a578060edbf6af36b7"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/pl.json"
+hash = "e804e75a3accbb16996edbc4a5f8a6031614dc4fec17e150a96e2810d6e2fd1b"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/ru.json"
+hash = "e0e46538cee89f162363170faaab5a133d0870e58573e40cce1e8c6ddf185f2a"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/uk.json"
+hash = "1e071bb59e8012d352ea4532fa0eba58a5f5d4db35707908a23a7ae3b5e381cb"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/lang/zh.json"
+hash = "7ec73d271c59ba866c9c31ddfba56d4cbe9b9b562c1e2081da2dfa23fc7112b7"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/01f67be3b53109ced1d6e7faa809cbfe3f3c93e0.jpg"
+hash = "010aa9a5668eedc23130cd98fb94fe80dfaec2bf7bb0451bb9efc6d12ee4c5bd"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/092b9f6ba22119286e2ef830156092a7c52c29e8.jpg"
+hash = "416c335ebf14d5dd93b6cf5516ad4b576c7824a79c0dd3539eb0aea115b69fc8"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/0bdc9ba7f8518b64dbe9496a0fd47b9488ac7ef5.jpg"
+hash = "912269bbfa33f2ad96a9b1cd0dfc7a5ffdbfe18add70c59b9e4d245a066e8b8b"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/1460550bd8acbb40ac06e3c5e23dd23baaacdcd6.jpg"
+hash = "be2d060c89ff838682f3ae2ed8bd93e3894c612cb80d785652995aae938fb57e"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/14a26da568a2e1053134c2a05b9edcfb49af72df.jpg"
+hash = "c5e074d84f471ab846e6176935576ebbefc31c61c8b16cacbc547961d435ced8"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/15929da1e06d2e7697e5c52f1b346af1636856ab.jpg"
+hash = "b05c996d79a420ab3f7ddffbfe0e0cfad7cb193ef27f480b4849e3e419096dfd"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/1a07886ad1f8184d8650dc998336dca3e52c512d.jpg"
+hash = "2c9e9e720441c727ef6eed0954b24026fc5558f8e7c1b1ed5919a331e346a606"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/1a840253abfeb71704952caa79b70dbbffbfb5d3.jpg"
+hash = "d9a1ef22058465d495dceae248ccaca658491eac02854d96dc5a12808553eb67"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/1bb1d5992e7e9b8b2c0e8c7ef4482a721b31b55b.jpg"
+hash = "f0e54aada6c3eb48e611387def13206d58fb64f59c8771d745a0e3bb1c070a3e"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/231f46e1b16ff1577e5acd3ed8b1470a4ef7c98b.jpg"
+hash = "064775a96b334f16c2828ee8308a923ad9ae66dd40c6a657b79e68110770e606"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/23a2b56fcd8f1b814da9ed79cd5502a16b395414.jpg"
+hash = "b2be9e0026ace9888bf085377595d42bab4b610d59cbd80c47dbb69c4c40bdf7"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/298d3f37690aaa7aa8e4d149ea1a4aa4080f4dfb.jpg"
+hash = "1300cb8e270c849264d314f16670392d248df40071d9aa90c16c577532004ca1"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/2c97df4b3e51ec4d0496231c4e1141b3ee3952e2.jpg"
+hash = "99fd8311cb3e285100196841c37acfb1294bf5add2a0efa899eb6548234407a4"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/36f114b285fd7c39d89cfb90d00f1ab14197d99e.jpg"
+hash = "e2ba7e923e617f7f8b769e44763420dcaa90e3d50de85f912d02fa6109b398b3"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/3dbb0406e3a6097d966fdacf4cf2e68291d1acdc.jpg"
+hash = "11d78f3b25763650ce6a19e83cb4e0d00b62cc072292bb11a98f4c9c7d466c83"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/4b4b34cbb20ef1a7bba2ee0d6e613aed3ef18ee6.jpg"
+hash = "b65db6f381af1f5c75147e8cada90a776399807afebd762d1c6f5978ae42414b"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/4ef100378e32bd7aff7ae1bc03c939d967e77ec4.jpg"
+hash = "3a224ccbfff00b8263ba9c48dadf5b244ff7a4a43219349512f128a528fe52e0"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/61846a3c767afeb7bd6c7d871e3b267dc8009c2e.jpg"
+hash = "67dfca79e024e4ba3c7632697d366de2f00456507fc0aa29887fd3fd2a2ea1bc"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/618c618d2ead9383c35d2d01ffaf34b98bcf2647.jpg"
+hash = "acc00687c4636912c05e6ddfddb8deb60f97ac9a05d9c2f6af9ecb00be292477"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/653e2d7f728914a5f8e43213f76fdf93ccf45460.jpg"
+hash = "b1426cf17e66ad8f54cba06af3d02f90d4d2b80ddde2f3c1c435558b572965ac"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/6eb07a88f08a850033400cb4b5965325b18e9942.jpg"
+hash = "cc8f13749d8f9a90de091b4ca92d7d00cc68b1b857eb05a32dfbcb5dc03f3594"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/77f98132039a41fc839fe097c0d1d692b509c6d9.jpg"
+hash = "78ef431ba238de9fbcbd2a13af6d0fa2bbbd3e5b59c643234b0643cb008608b4"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/864044a62689fe331dc72478ac78acd2ba48f2b1.jpg"
+hash = "de40593921993a8847cb257ad70995efc15ebbe5a9bbf8bb86cc175b101fd163"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/8e60f54786a0a2cdaeac9adc8a81edcf049d7588.jpg"
+hash = "d83bcd2550f884b32576277087f738a9e439e5748573a4f1fa8a04441027c805"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/92ce8a203402216e57cdccfcbda9e01b8b95fceb.jpg"
+hash = "85997a036c17e44566b2edd8ba46a35b8c000474f46bc4f862f2ae1598fa7a51"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/94797e6e3e13fb93cc0342725e1839bce171b9b6.jpg"
+hash = "8b8b2f8da5473b8c67a64a96c9dce7ebdd78651200ebaa95bfefc9ccd2d62c6d"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/97d5a93921afe1abd032b8fe9a2bd0f757dd808d.jpg"
+hash = "693ef5875248c3231f8db82f94d75880a792df5cd196b6ebd55cb9c361db6d0b"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/99282b74420d118fa3dd8edbb4abc05bc7b43d38.jpg"
+hash = "a43381dbb6b41a804245112aa311c55a6198dbd01a23ded537f4cdea1e1a7024"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/a3198b52d25c8b0c29d5e81d6ce0edd9c60f4ddc.jpg"
+hash = "668aa4f0435f95ab7b75725b73b3857acf86c452a6b70d453788ec3ce1d2c4f3"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/b062640172fa393b3c90d7a1bc9af5bf24a60f6c.jpg"
+hash = "95337c48851898f98f0969f231d709cdcb62cda40196fe64d5cf799420cfcb4b"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/b1ef479f64dc4cf234ff8c1d80fca9ed6810da78.jpg"
+hash = "94ad0b2bac561108eebac9cde6eaa38bc25d21ec697e44394bd2204f88d98665"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/b74431cfe22a76573cd35d8e3214bc342ad2147a.jpg"
+hash = "1d6b11505e2be324aed1f8899aa524bdf3a2cec8a62169e82007f1ac61ca1c85"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/bf8e429fe77b14ecd5f757f05ccb37d8ca3c01a2.jpg"
+hash = "e1d5cbd59e4bc9ed322eb5fb520cff02c4cc95f7eae75e793a604c35b39d61e8"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/c81395ddfe5a0c3a77164c1812777c94bac607ac.jpg"
+hash = "12371274bed15df56e62b52b21dbb18791fe97165d57843b07de423dd8fdf387"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/cae3bb6df556861393721864db9fcf7a1552aebf.jpg"
+hash = "0be4b72658b6ec1cb4e9862aaa0e248db287fe920d6b7f17ff03942c99a06d4a"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/ce63b27a9025cd0b7105e8632ae83244644adffe.jpg"
+hash = "8f797272f0101cc9480aa5de3f037b6def7cafc7fbb5fdd0032db4d205e6af7c"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/cf4861919fa5f40c1c28bd154ea97941d38b9e36.jpg"
+hash = "40fb1ab9459476ab14bdef6f438ac85d9e952498923ffe17b2d7fc253ecca9c5"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/d48c3317d91a28aa7d340de1082b0d55d5e2c2f0.jpg"
+hash = "a0d000bc9fddbd49e5326cf2e359e7809e82279416c5a4b21838356a1f6fb84f"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/d505bcb20af37aaccb383baf9e85cfcf74f4d8fe.jpg"
+hash = "b85ef2b3d69d39a0afd1859bd2598cbc96c531d8173a7da97a61316c31bacf3c"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/d9171247b3ffd0c7767c74ed2b44b29a38244c31.jpg"
+hash = "466c0d8f508141911955eb06b59bc774eefe7ef2f52519be4de248fb606e95d6"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/dddc3312261a0b484d140b8db3aa2598aa061ecf.jpg"
+hash = "821b0ef4b8534bceb06f87873ede6f38f10840eea92f212bc48bf06a9e12757e"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/e02a32841ea811f610e995de35da342bd49a47c1.jpg"
+hash = "acbe1b41e4a7f1fef94781ac4e44c9ff706c6fa99a85c24165ee5666e686df5c"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/e702251c49dc5acfa875d48e8f995be4ae6b2146.jpg"
+hash = "d44320adfee214d43dce818b458549ad4ebb86c531b9b8f6aa51f0dfb8f5af0c"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/thumb-cache/f6068d718189dfeeb7b864896b01cacb99982ec1.jpg"
+hash = "dda220f08ccf390e5ebecdc7371bf028f9c3fce990b1bb3d807c1e4fa99e7b43"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/yt-cache/a779386ae48dc1af68c591ee507f340b22a8a881.json"
+hash = "a1befd03a990c8d1372858dfb3eb5b645322db36610a1dbe762052f659ae6be7"
+preserve = true
+
+[[files]]
+file = "config/dreamdisplays/yt-cache/ab08d369bbe0c7afbe4dd5ddd3b2cb74bfa6a8b5.json"
+hash = "2f0b64e18ecd5b4640aa2c406b60f63f54ea668e40938781840c88b8eb29e73c"
+preserve = true
+
+[[files]]
 file = "config/drippyloadingscreen/early_loading_startup_profile.properties"
-hash = "ef484c0d3099eb3c1cd27f95212f21453b4823d052769a4333f9e2585bac2217"
+hash = "5a381b6079c85abed9c51f5d913136d2306fe18979a3950658f04ed71e0920cd"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
@@ -310,7 +615,7 @@ preserve = true
 
 [[files]]
 file = "config/iris.properties"
-hash = "0ff9575251ebf933259f227dd4c1c683561e9d70ab63d81882f48ad49f8e480e"
+hash = "d519e5a19b0deafc5732b4ac68283c9a797484fc4a445020cca4d70b7ba476fc"
 preserve = true
 
 [[files]]
@@ -371,6 +676,11 @@ preserve = true
 [[files]]
 file = "config/moreculling.toml"
 hash = "689f73f9fab4e831dff286a126e4c7fb8a0587cd1220e9284235891cefc8f8f3"
+preserve = true
+
+[[files]]
+file = "config/music_disc_maker-client.toml"
+hash = "7323d7bbb4faae71e537df36f51e78c99b58b587e65d31a51895fb58863ab49c"
 preserve = true
 
 [[files]]
@@ -519,8 +829,8 @@ hash = "e6d60aeb0a5befef4fecb1540d07b242aa6fa16a181b21b489d771c86a7cdb84"
 metafile = true
 
 [[files]]
-file = "mods/beatlamp-neoforge-1.21.1-1.2.2.pw.toml"
-hash = "117a874293a4eb61870b646f6a46bf9560281539808e0bfcfb089340a171f1d6"
+file = "mods/beatlamp-neoforge-1.21.1-1.2.3.pw.toml"
+hash = "935705ae61ef4d6bc64639dc94f1f2b696a39cfdcf4ae4fce99eb2eaaef3e3a6"
 metafile = true
 
 [[files]]
@@ -629,8 +939,8 @@ hash = "7e114a3e30c1e812a285ce29ade2088bc60e8b25da73b99103f69c938c9a4cad"
 metafile = true
 
 [[files]]
-file = "mods/hc3_garou-1.21.1-1.1.6.pw.toml"
-hash = "0e0baf9f8f1482d30f8482117e77d53b0a1e6c5405784e0b3438b40ca8926fb2"
+file = "mods/hc3_garou-1.21.1-1.1.7.pw.toml"
+hash = "c568cc86f3a30028eb5428bcd85dc3fac28f978e07dd4cfc0ca97943a84220fa"
 metafile = true
 
 [[files]]
@@ -770,7 +1080,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "0bc817e29c3b9b5a32cb205103b9006e0044439495bc549e6566309d2e4da099"
+hash = "ac0dd3c73801c6301515942f14a25a88820c9ec8c280b9b63706b0eea6422e8a"
 preserve = true
 
 [[files]]
