@@ -1,0 +1,8 @@
+name = "hc3tiempo-1.4.3"
+filename = "hc3tiempo-1.4.3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/hc3tiempo-1.4.3.jar"
+hash-format = "sha256"
+hash = "5d9b523444cab4f8ffaca54902f7aaf376a3b67a37cc14022480fd70405f735c"

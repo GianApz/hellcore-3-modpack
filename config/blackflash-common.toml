@@ -21,7 +21,7 @@ ringMs = 600
 # Range: 0.0 ~ 0.5
 ringJitter = 0.15
 #Half-width in ms of the perfect timing window.
-# Default: 20
+# Default: 21
 # Range: 10 ~ 500
 perfectWindowMs = 20
 #Perfect window multiplier while in the Zone.
