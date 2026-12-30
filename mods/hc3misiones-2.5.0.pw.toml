@@ -1,0 +1,8 @@
+name = "hc3misiones-2.5.0"
+filename = "hc3misiones-2.5.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/GianApz/hellcore-3-modpack/releases/download/mods-assets/hc3misiones-2.5.0.jar"
+hash-format = "sha256"
+hash = "64a4289de1bdcf2216c92e46c9138a21efe46787c816badf7375c76eb4f54caf"
